@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_ist": "28 Dec 2026, 08:30 IST",
+  "generated_ist": "28 Dec 2026, 08:43 IST",
   "price_source": "Yahoo Finance daily chart API (query1.finance.yahoo.com), 2 years of daily closes; EMAs computed in screen.py",
   "news_source": "Google News RSS, last 24 hours, per stock, each item linked to its publisher",
   "last_close_date": "2026-12-24"
@@ -27,12 +27,6 @@
      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOXh1ZnF0TmIzcVNDdHMxbHdTNlBGNEFRLXJNM2dXUEh2Ulkzc19lcEdtMHZVNnBDRkxiNDdxQnpiSWFib0VMMUF0dXFLaU5zNDVXSGc1VWlRYWdBanhWSFhpLWszSmxtdEZXRE81Rko5NmdSLVFmdGJXWDRfN21wSTZiWjE4NHV2NHM2eUcwcHUwOHpKMDVtUUMzZXBoX3pRb2NuLV9mX3cxc2lnMXdzRFdLcFZaTXE0RUwydHZacU5XUFBya0pNLXQxeWgtZzR5MWxBenlrLWttdWtHTk1yTFhnYXpNSUd5ME9DdUQ5cDR3VURXUWg2OdIB_gFBVV95cUxPZTNiOC1KVGphOXJZcFhmQ0IyYWdyeURWUWJDS1VrRjFfQkwweXczU1JMNU0yOHZNZ2FFc19YVXZFYnNuY1ExY1BTbldrQi1rUU5iTkJYTmkwWUYyUE1saFNvTjcwSE9iTllERFVDWU1vaFRuWW1BUHAzMXhZZWNHYzJVSjJSaU5jN2JmT0ZsOUt4SmRDaExtLXlqQ1YtTVNiN0plQ2FXdDd0WG9sdENlUXU0SWlPLXN6VlI3LWh4ZWt6ek5BZXZzakRZOFdnN2hsNDFQN2FyN2ZBQWhqOFphbHhMUUFwMlg0a2tNdG54b1B3cmdhcEp6ZmNzQmQxQQ?oc=5",
      "published": "Sun, 27 Dec 2026 09:14:30 GMT",
      "source": "The Economic Times"
-    },
-    {
-     "title": "RIL promoter group confirms no encumbrance on shares in FY26 - scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYnBPZUFYdjZtdnBFOS1QbDJiU3RwbVRUdG9HekJXTXJfU2RzV2d0dUM0OU1TbHVuUTFMWUdBN3Vnck1PRXU0NjFjeHRSalJwTTRLeUJTc3RkTGY1YkphZjRlQUlGQ2x3MWlrZS1jXzlSUGhVVlB4X3RzbE54ZWpUOUhuQXNhTDFCbXNjUl9DaXpzdTltVmZfdTE1cWdwdXozd0NkUGhENDZPVUVfQTloTHQ0SklxeUl0?oc=5",
-     "published": "Sun, 27 Dec 2026 09:15:24 GMT",
-     "source": "scanx.trade"
     }
    ]
   },
@@ -56,7 +50,14 @@
    "ema200": 800.74,
    "zone": "bull zone",
    "closes_used": 496,
-   "news": []
+   "news": [
+    {
+     "title": "HDFC Bank (NSEI:HDFCBANK) Stock May Trade Above Fair Value On Earnings - Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQa2J2TmxXa2lSSU9UTEIwMmtKQm1YdWx5QnlmVlpLdG8wZ0MyUEE0a2VBeUhHZmZXUHBZb09idDZBTmppbXBTS2dhalVIREhCc3dpanNmaEVwbUtfTXYtVkp0YmlrdFdORXlzLVpwS18zdDFJdmJCTnF5Z203WEt3TFllWGlMT0JBLU4zcEZCZnQ0WUJfWExtOC1Vd0p5WmFBRnpJWlNJRmQ3QjEyUGRaMFZpSWFXZ3VHMzhxYkdES0w4eFlaLTh0MVJGeXotQdIB0wFBVV95cUxNaGhDZ2dMSkZsRUhaTVhXQUdmU09fenJiWUlpX0hkV2VHUlpzYXVKQl9hVGZRa1RvUnVLU0lYV3M5SEx1V2tnMzRPOVJ1YTJVUmdULUdVczVXc3hjaVZXNFUxeGJkZlZ0ejVLY2tzWlJEb1BoNU5NZ2lrR0ZYal8wRTRrRWlZblhqcEM4ZFh4SElvbzRkQlh0YTNLUExQZm9SRE5XVU5VWFR3UG96MWtGenFacHpOOVctZnhsMnBmV09RZUdxbVNJWVQyMG9Wa2FKV1E0?oc=5",
+     "published": "Sun, 27 Dec 2026 23:12:39 GMT",
+     "source": "Simply Wall St"
+    }
+   ]
   },
   {
    "symbol": "LT",
@@ -66,46 +67,6 @@
    "ema50": 4098.61,
    "ema200": 3968.29,
    "zone": "bull zone",
-   "closes_used": 496,
-   "news": []
-  },
-  {
-   "symbol": "SBIN",
-   "date": "2026-12-24",
-   "close": 1092.0,
-   "ema21": 1101.98,
-   "ema50": 1077.38,
-   "ema200": 1029.64,
-   "zone": "mixed",
-   "closes_used": 496,
-   "news": [
-    {
-     "title": "Weekly Recap: SBI foreign cap bill sent to committee and NCLAT orders bank fund transfer - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSDdyOFA4aktUZThqZFlOaUVuX0FHT3Nod1lVUHNIQjZiTXBxaVY1Sm9FTGhoMUN2TVJmNHJ5cGlIZzBMZElEN3k2VHlTTWdkWUVlcHpJd0licGZmdmQ3M3o0a3FOZ2ZrWHBiZUlUU0JGcnAzcEhUOFF2S3dpZHlyWGpsclI1NGFGWWpNSW5vc3FpaUo4YTdnMlhFWERNTnlwM2o4QWR4SGhDa2daZERvZEFmNjVsVG5GbVlVZ2xJbUNXT3NqcE9XeUs2VFJRcFUzU085VVBtNGtyd3laRW9OUHRXUQ?oc=5",
-     "published": "Mon, 28 Dec 2026 01:00:00 GMT",
-     "source": "TradingView"
-    }
-   ]
-  },
-  {
-   "symbol": "ITC",
-   "date": "2026-12-24",
-   "close": 296.5,
-   "ema21": 299.84,
-   "ema50": 291.63,
-   "ema200": 298.04,
-   "zone": "mixed",
-   "closes_used": 496,
-   "news": []
-  },
-  {
-   "symbol": "INFY",
-   "date": "2026-12-24",
-   "close": 1083.5,
-   "ema21": 1141.6,
-   "ema50": 1137.66,
-   "ema200": 1190.85,
-   "zone": "bear zone",
    "closes_used": 496,
    "news": []
   }
