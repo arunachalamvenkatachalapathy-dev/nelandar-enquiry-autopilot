@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pre-open screen - NSE watchlist</title>
+<style>
+ :root{--ink:#0f1b16;--muted:#5d6b64;--line:#dfe6e1;--ground:#f6f8f6;--accent:#1d5c46}
+ *{box-sizing:border-box}
+ body{margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+ .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+ header{border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff}
+ .bar{display:flex;align-items:center;justify-content:space-between;height:62px}
+ .brand{font-weight:700;letter-spacing:-.02em}
+ .brand span{color:var(--accent)}
+ .stamp{font-size:13px;color:var(--muted)}
+ h1{font-size:30px;letter-spacing:-.02em;margin:26px 0 6px}
+ .lede{color:var(--muted);margin:0 0 8px}
+ .rule{background:#fff8e6;border:1px solid #f0e0b0;border-radius:10px;padding:12px 14px;font-size:14px;margin:18px 0 26px}
+ .row{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 14px;background:#fff}
+ .head{display:flex;justify-content:space-between;align-items:center}
+ .sym{font-weight:700;font-size:17px;letter-spacing:-.01em}
+ .zone{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-radius:999px;padding:4px 10px}
+ .zone.bull{background:#e7f4ec;color:#1d5c46}
+ .zone.bear{background:#fdeaea;color:#a02c2c}
+ .zone.mixed{background:#eef0f2;color:#4a5560}
+ .nums{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0 6px}
+ .nums div{background:var(--ground);border-radius:8px;padding:8px 10px}
+ .nums b{display:block;font-size:15px}
+ .nums span{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+ .news{margin:10px 0 0;padding-left:18px;font-size:14px}
+ .news li{margin:6px 0}
+ .news a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+ .src{display:block;font-size:11.5px;color:var(--muted)}
+ .news .none{color:var(--muted);list-style:none;margin-left:-18px}
+ .err .note{color:var(--muted);font-size:14px}
+ footer{border-top:1px solid var(--line);margin-top:26px;padding:18px 0 40px;color:var(--muted);font-size:13px}
+ @media(max-width:560px){.nums{grid-template-columns:repeat(2,1fr)}h1{font-size:24px}}
+</style></head>
+<body>
+<header><div class="wrap bar"><div class="brand">Pre-open <span>screen</span></div><div class="stamp">28 Dec 2026, 08:10 IST</div></div></header>
+<main class="wrap">
+  <h1>Your watchlist, before the bell</h1>
+  <p class="lede">Last close, three EMAs and one zone label per stock, with the overnight news and filings that mention it. Data as of the close on 2026-12-24.</p>
+  <div class="rule"><b>Zone labels only.</b> This page names where the price sits against its own averages. It contains no buy, sell or hold call, no target and no forecast, and nothing here is investment advice.</div>
+  
+      <div class="row">
+        <div class="head"><span class="sym">RELIANCE</span><span class="zone bear">bear zone</span></div>
+        <div class="nums">
+          <div><b>1,228.80</b><span>close</span></div>
+          <div><b>1,278.53</b><span>EMA 21</span></div>
+          <div><b>1,285.51</b><span>EMA 50</span></div>
+          <div><b>1,310.57</b><span>EMA 200</span></div>
+        </div>
+        <ul class="news"><li><a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbkxQbzdDVjNJQ0JNNGRVVE94SUlhODZEcjc0aVFYUEg2TzBJbE1IUVRiRUhES1pXMTlqaVNOOTNpaFB3T1UyOHltaVpDX1hZQVlqdURKUnBtYnA2V3MwdURnVjdFU2hfM2RBRENlSGh4MnBpSmRZVDNIWDRpQkUwUzBiQUNfbHFEc3VtX0kzOElBYm13NWVZNDM5MmJnV0pFTW5aTU1pYTA0RnUwQ2FXNkhqRDhhMFFzT0ZnazRnZ2pFY3g1X3U2S2pGNE9MbUZzeDJGUlprU1FYZ3hXOE9lZQ?oc=5" target="_blank" rel="noopener">Weekly Recap: Reliance subsidiary signs PDVSA contract and acquires 50.94% of Network18 - TradingView</a><span class="src">TradingView</span></li><li><a href="https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOXh1ZnF0TmIzcVNDdHMxbHdTNlBGNEFRLXJNM2dXUEh2Ulkzc19lcEdtMHZVNnBDRkxiNDdxQnpiSWFib0VMMUF0dXFLaU5zNDVXSGc1VWlRYWdBanhWSFhpLWszSmxtdEZXRE81Rko5NmdSLVFmdGJXWDRfN21wSTZiWjE4NHV2NHM2eUcwcHUwOHpKMDVtUUMzZXBoX3pRb2NuLV9mX3cxc2lnMXdzRFdLcFZaTXE0RUwydHZacU5XUFBya0pNLXQxeWgtZzR5MWxBenlrLWttdWtHTk1yTFhnYXpNSUd5ME9DdUQ5cDR3VURXUWg2OdIB_gFBVV95cUxPZTNiOC1KVGphOXJZcFhmQ0IyYWdyeURWUWJDS1VrRjFfQkwweXczU1JMNU0yOHZNZ2FFc19YVXZFYnNuY1ExY1BTbldrQi1rUU5iTkJYTmkwWUYyUE1saFNvTjcwSE9iTllERFVDWU1vaFRuWW1BUHAzMXhZZWNHYzJVSjJSaU5jN2JmT0ZsOUt4SmRDaExtLXlqQ1YtTVNiN0plQ2FXdDd0WG9sdENlUXU0SWlPLXN6VlI3LWh4ZWt6ek5BZXZzakRZOFdnN2hsNDFQN2FyN2ZBQWhqOFphbHhMUUFwMlg0a2tNdG54b1B3cmdhcEp6ZmNzQmQxQQ?oc=5" target="_blank" rel="noopener">Adani beats Tata and Reliance in 2026 stock market race with Rs 1.4 lakh crore wealth surge - The Economic Times</a><span class="src">The Economic Times</span></li><li><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYnBPZUFYdjZtdnBFOS1QbDJiU3RwbVRUdG9HekJXTXJfU2RzV2d0dUM0OU1TbHVuUTFMWUdBN3Vnck1PRXU0NjFjeHRSalJwTTRLeUJTc3RkTGY1YkphZjRlQUlGQ2x3MWlrZS1jXzlSUGhVVlB4X3RzbE54ZWpUOUhuQXNhTDFCbXNjUl9DaXpzdTltVmZfdTE1cWdwdXozd0NkUGhENDZPVUVfQTloTHQ0SklxeUl0?oc=5" target="_blank" rel="noopener">RIL promoter group confirms no encumbrance on shares in FY26 - scanx.trade</a><span class="src">scanx.trade</span></li><li><a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWTlETUhaekcwaHN2UEpWR1h4TjhkekdtTWwwaE9hNmRqMHVnV280OHJ5M2tkUmhGa09mT2g5OTdCMFo1eHBTSHl2Mlp6OFdWNVMxeFpWTUY3OVlCYndha2lRVUN0UGduWWZWdFVwT2RrN0lNaFVIbUZQeUVaUnRQWUc0b2N0bnUzYUt2Q0JhSXg2bkROV3h6UHEzNXkxNFJGa3A1RWIzalBETy1VTzZBelhMaGxaXzlwdnp1c0Z3WHZHOVV6UVllMW94N3M0NjAwbWVEYnNiSWVSdUJNelVxb25jT0EwUQ?oc=5" target="_blank" rel="noopener">Reliance Chemotex Announces Trading Window Closure From January 1, 2027 - The Globe and Mail</a><span class="src">The Globe and Mail</span></li></ul>
+      </div>
+      <div class="row">
+        <div class="head"><span class="sym">TCS</span><span class="zone bear">bear zone</span></div>
+        <div class="nums">
+          <div><b>2,474.90</b><span>close</span></div>
+          <div><b>2,542.31</b><span>EMA 21</span></div>
+          <div><b>2,484.70</b><span>EMA 50</span></div>
+          <div><b>2,488.31</b><span>EMA 200</span></div>
+        </div>
+        <ul class="news"><li class="none">Nothing in the last 24 hours.</li></ul>
+      </div>
+      <div class="row">
+        <div class="head"><span class="sym">INFY</span><span class="zone bear">bear zone</span></div>
+        <div class="nums">
+          <div><b>1,083.50</b><span>close</span></div>
+          <div><b>1,141.60</b><span>EMA 21</span></div>
+          <div><b>1,137.66</b><span>EMA 50</span></div>
+          <div><b>1,190.85</b><span>EMA 200</span></div>
+        </div>
+        <ul class="news"><li><a href="https://news.google.com/rss/articles/CBMiggJBVV95cUxQQ3NtS2VyamJlM3lERTY0eTl5RVZyalpnTWZUVlA2eW5EMkNVVzJsYzFPU211MGp3c01jbzN1UnRWOFdhU2tidXZsTURkNmh1WUI1eUxybHFmeVBvWW5nUGk2U3JoVzBrTWoyXzFTT1M0NVRnY0Q0aTU4NUx0WUR5elR2NmM0MHktMm82bVl4ZV9NUV9DMF81QzFxOUxUVG1xLTUyem1FQzVaWnVDQ1RwT1BvNWRNWU11dXFoTkRkTEtFNnhQUkdlNEtMWXR5T3JOd3hOaXlZNmhuSVJfRGpfUkVlcFVoMGNOWDFQNXYzS0U3TmJ1RnBRdmZ5ano2OTE3bEHSAYcCQVVfeXFMUHJSeTRfTHNsV01QTDgyOGFVSE9FTkdBWWlWRi1jZ0tEaFZwZ3RTYnBjSlZfNUVZNm5hMVgxSlNvZUg5cGdYSkJkbFZ5aDkwdllHemRoNng1czVWRzNuMU1zVG5TTWkwSEhCdWJEQmdST2Y0d21UaUZZUGU2MXR5MG5MU25oMUtEQnBlV1JOMjBzXzZTSGw5S0ZtMGhFOWZwRkRSUE9sRkVMVVJLV1NYalRycGpfdjhhMDBsUGdRek1DZFRLT0o4SENLZk5tU0ttUHpRWC1qNUlaaEtWMFM3dkxuY0hwT2psUXlTdXNPOTdlakJ2MmNDYU1HQ1gxSjE3SG9uQ3lGeDQ?oc=5" target="_blank" rel="noopener">GIFT Nifty up 110 pts; YES Bank, Anjali Labtech, Infy, Dr Reddys, Sterlite among top stocks in focus - Business Today</a><span class="src">Business Today</span></li><li><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcTlaNW5nS1RrMG9JQkZQek13SGNiaE4tdWFrZVRBaGVqTC1XcnFvOVlobjFDNXdEX0Nxb1k1TzZHVjhKLXBnZmFpTEFWd2JvSzJSb1d4aEpvYkgyQlA1UG1La2ppY0kxZGI4ZFgtUVRHQXhpQTFSRVFHa3d2Sm5URUNfVDhOeGxYM0ZsM1p6VEdnam9jWUEtdUptdHRBeXNWbDBpNlQ1dW1rWDAwYzMyZkRUTmJIUENJMEtEb0N1SWpSZmthSTNjYUJIeG1Jdlg0c01sRXJqZw?oc=5" target="_blank" rel="noopener">Weekly Recap: Infosys revenue rises 1.2% and is named in GST irregularities list - TradingView</a><span class="src">TradingView</span></li></ul>
+      </div>
+      <div class="row">
+        <div class="head"><span class="sym">HDFCBANK</span><span class="zone bull">bull zone</span></div>
+        <div class="nums">
+          <div><b>859.80</b><span>close</span></div>
+          <div><b>856.76</b><span>EMA 21</span></div>
+          <div><b>819.17</b><span>EMA 50</span></div>
+          <div><b>800.74</b><span>EMA 200</span></div>
+        </div>
+        <ul class="news"><li><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxQa2J2TmxXa2lSSU9UTEIwMmtKQm1YdWx5QnlmVlpLdG8wZ0MyUEE0a2VBeUhHZmZXUHBZb09idDZBTmppbXBTS2dhalVIREhCc3dpanNmaEVwbUtfTXYtVkp0YmlrdFdORXlzLVpwS18zdDFJdmJCTnF5Z203WEt3TFllWGlMT0JBLU4zcEZCZnQ0WUJfWExtOC1Vd0p5WmFBRnpJWlNJRmQ3QjEyUGRaMFZpSWFXZ3VHMzhxYkdES0w4eFlaLTh0MVJGeXotQdIB0wFBVV95cUxNaGhDZ2dMSkZsRUhaTVhXQUdmU09fenJiWUlpX0hkV2VHUlpzYXVKQl9hVGZRa1RvUnVLU0lYV3M5SEx1V2tnMzRPOVJ1YTJVUmdULUdVczVXc3hjaVZXNFUxeGJkZlZ0ejVLY2tzWlJEb1BoNU5NZ2lrR0ZYal8wRTRrRWlZblhqcEM4ZFh4SElvbzRkQlh0YTNLUExQZm9SRE5XVU5VWFR3UG96MWtGenFacHpOOVctZnhsMnBmV09RZUdxbVNJWVQyMG9Wa2FKV1E0?oc=5" target="_blank" rel="noopener">HDFC Bank (NSEI:HDFCBANK) Stock May Trade Above Fair Value On Earnings - Simply Wall St</a><span class="src">Simply Wall St</span></li></ul>
+      </div>
+      <div class="row">
+        <div class="head"><span class="sym">SBIN</span><span class="zone mixed">mixed</span></div>
+        <div class="nums">
+          <div><b>1,092.00</b><span>close</span></div>
+          <div><b>1,101.98</b><span>EMA 21</span></div>
+          <div><b>1,077.38</b><span>EMA 50</span></div>
+          <div><b>1,029.64</b><span>EMA 200</span></div>
+        </div>
+        <ul class="news"><li><a href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSDdyOFA4aktUZThqZFlOaUVuX0FHT3Nod1lVUHNIQjZiTXBxaVY1Sm9FTGhoMUN2TVJmNHJ5cGlIZzBMZElEN3k2VHlTTWdkWUVlcHpJd0licGZmdmQ3M3o0a3FOZ2ZrWHBiZUlUU0JGcnAzcEhUOFF2S3dpZHlyWGpsclI1NGFGWWpNSW5vc3FpaUo4YTdnMlhFWERNTnlwM2o4QWR4SGhDa2daZERvZEFmNjVsVG5GbVlVZ2xJbUNXT3NqcE9XeUs2VFJRcFUzU085VVBtNGtyd3laRW9OUHRXUQ?oc=5" target="_blank" rel="noopener">Weekly Recap: SBI foreign cap bill sent to committee and NCLAT orders bank fund transfer - TradingView</a><span class="src">TradingView</span></li></ul>
+      </div>
+      <div class="row">
+        <div class="head"><span class="sym">LT</span><span class="zone bull">bull zone</span></div>
+        <div class="nums">
+          <div><b>4,220.00</b><span>close</span></div>
+          <div><b>4,200.67</b><span>EMA 21</span></div>
+          <div><b>4,098.61</b><span>EMA 50</span></div>
+          <div><b>3,968.29</b><span>EMA 200</span></div>
+        </div>
+        <ul class="news"><li class="none">Nothing in the last 24 hours.</li></ul>
+      </div>
+      <div class="row">
+        <div class="head"><span class="sym">ITC</span><span class="zone mixed">mixed</span></div>
+        <div class="nums">
+          <div><b>296.50</b><span>close</span></div>
+          <div><b>299.84</b><span>EMA 21</span></div>
+          <div><b>291.63</b><span>EMA 50</span></div>
+          <div><b>298.04</b><span>EMA 200</span></div>
+        </div>
+        <ul class="news"><li class="none">Nothing in the last 24 hours.</li></ul>
+      </div>
+  <footer>
+    Prices: Yahoo Finance daily chart API (query1.finance.yahoo.com), 2 years of daily closes; EMAs computed in screen.py.<br>
+    News and filings: Google News RSS, last 24 hours, per stock, each item linked to its publisher.<br>
+    EMA 21/50/200 seeded with the simple average of the first N closes, then recursive with k = 2/(N+1), computed in screen.py from the same daily closes.
+  </footer>
+</main>
+</body></html>
