@@ -14,11 +14,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
       - name: Build the screen and the per-subscriber emails
         run: python3 run_daily.py
+
       - name: Publish the day's numbers
         run: |
           git config user.name "preopen-bot"
@@ -30,8 +33,13 @@ jobs:
             git commit -m "screen: $(date -u +%Y-%m-%dT%H:%MZ)"
             git push
           fi
+
       - name: Email every subscriber
         env:
+          # any one of these three makes the step send; see send_mail.py
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_FROM: ${{ vars.MAIL_FROM }}
         run: python3 send_mail.py
