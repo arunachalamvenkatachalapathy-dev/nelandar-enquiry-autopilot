@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_ist": "28 Dec 2026, 08:43 IST",
+  "generated_ist": "28 Dec 2026, 08:46 IST",
   "price_source": "Yahoo Finance daily chart API (query1.finance.yahoo.com), 2 years of daily closes; EMAs computed in screen.py",
   "news_source": "Google News RSS, last 24 hours, per stock, each item linked to its publisher",
   "last_close_date": "2026-12-24"
@@ -27,6 +27,12 @@
      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOXh1ZnF0TmIzcVNDdHMxbHdTNlBGNEFRLXJNM2dXUEh2Ulkzc19lcEdtMHZVNnBDRkxiNDdxQnpiSWFib0VMMUF0dXFLaU5zNDVXSGc1VWlRYWdBanhWSFhpLWszSmxtdEZXRE81Rko5NmdSLVFmdGJXWDRfN21wSTZiWjE4NHV2NHM2eUcwcHUwOHpKMDVtUUMzZXBoX3pRb2NuLV9mX3cxc2lnMXdzRFdLcFZaTXE0RUwydHZacU5XUFBya0pNLXQxeWgtZzR5MWxBenlrLWttdWtHTk1yTFhnYXpNSUd5ME9DdUQ5cDR3VURXUWg2OdIB_gFBVV95cUxPZTNiOC1KVGphOXJZcFhmQ0IyYWdyeURWUWJDS1VrRjFfQkwweXczU1JMNU0yOHZNZ2FFc19YVXZFYnNuY1ExY1BTbldrQi1rUU5iTkJYTmkwWUYyUE1saFNvTjcwSE9iTllERFVDWU1vaFRuWW1BUHAzMXhZZWNHYzJVSjJSaU5jN2JmT0ZsOUt4SmRDaExtLXlqQ1YtTVNiN0plQ2FXdDd0WG9sdENlUXU0SWlPLXN6VlI3LWh4ZWt6ek5BZXZzakRZOFdnN2hsNDFQN2FyN2ZBQWhqOFphbHhMUUFwMlg0a2tNdG54b1B3cmdhcEp6ZmNzQmQxQQ?oc=5",
      "published": "Sun, 27 Dec 2026 09:14:30 GMT",
      "source": "The Economic Times"
+    },
+    {
+     "title": "RIL promoter group confirms no encumbrance on shares in FY26 - scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYnBPZUFYdjZtdnBFOS1QbDJiU3RwbVRUdG9HekJXTXJfU2RzV2d0dUM0OU1TbHVuUTFMWUdBN3Vnck1PRXU0NjFjeHRSalJwTTRLeUJTc3RkTGY1YkphZjRlQUlGQ2x3MWlrZS1jXzlSUGhVVlB4X3RzbE54ZWpUOUhuQXNhTDFCbXNjUl9DaXpzdTltVmZfdTE1cWdwdXozd0NkUGhENDZPVUVfQTloTHQ0SklxeUl0?oc=5",
+     "published": "Sun, 27 Dec 2026 09:15:24 GMT",
+     "source": "scanx.trade"
     }
    ]
   },
