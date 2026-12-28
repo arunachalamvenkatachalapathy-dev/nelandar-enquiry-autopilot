@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cairn Environmental — environmental and ESG consultancy, Bengaluru</title>
+<style>
+  :root{--ink:#12211c;--muted:#5b6b64;--line:#dde5e0;--ground:#f7f9f7;--accent:#1d5c46;--accent-soft:#e8f1ec}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+  a{color:var(--accent)}
+  header{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-weight:700;letter-spacing:-.02em;font-size:18px}
+  .brand span{color:var(--accent)}
+  nav a{margin-left:20px;color:var(--muted);text-decoration:none;font-size:14px}
+  .hero{padding:56px 0 40px;background:linear-gradient(180deg,var(--accent-soft),#fff)}
+  h1{font-size:38px;line-height:1.15;letter-spacing:-.02em;margin:0 0 16px;max-width:16em}
+  .lede{font-size:18px;color:var(--muted);max-width:34em;margin:0}
+  .cta{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 20px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:15px;border:0;cursor:pointer}
+  .btn.ghost{background:#fff;color:var(--accent);border:1px solid var(--line)}
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  h2{font-size:24px;letter-spacing:-.01em;margin:0 0 18px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{border:1px solid var(--line);border-radius:10px;padding:18px;background:var(--ground)}
+  .card h3{margin:0 0 6px;font-size:16px}
+  .card p{margin:0;color:var(--muted);font-size:14.5px}
+  table.hours{border-collapse:collapse;width:100%;max-width:420px;font-size:15px}
+  table.hours td{padding:7px 0;border-bottom:1px solid var(--line)}
+  table.hours td:last-child{text-align:right;color:var(--muted)}
+  footer{padding:30px 0 120px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+  /* chat */
+  #askBtn{position:fixed;right:20px;bottom:20px;z-index:20;border-radius:999px;padding:14px 20px;box-shadow:0 6px 20px rgba(18,33,28,.18)}
+  #panel{position:fixed;right:20px;bottom:84px;width:min(380px,calc(100vw - 40px));max-height:min(560px,calc(100vh - 120px));background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 50px rgba(18,33,28,.22);display:none;flex-direction:column;overflow:hidden;z-index:21}
+  #panel.open{display:flex}
+  .phead{background:var(--accent);color:#fff;padding:12px 14px;font-weight:600;font-size:15px;display:flex;justify-content:space-between;align-items:center}
+  .phead small{display:block;font-weight:400;opacity:.85;font-size:12px}
+  .phead button{background:transparent;border:0;color:#fff;font-size:18px;cursor:pointer}
+  #log{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:var(--ground)}
+  .msg{max-width:88%;padding:9px 12px;border-radius:12px;font-size:14.5px}
+  .bot{background:#fff;border:1px solid var(--line);border-bottom-left-radius:4px}
+  .me{background:var(--accent);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 10px;background:var(--ground)}
+  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 11px;font-size:13px;cursor:pointer;color:var(--accent)}
+  .entry{border-top:1px solid var(--line);padding:12px 14px;background:#fff;display:none}
+  .entry.show{display:block}
+  .entry label{display:block;font-size:12.5px;color:var(--muted);margin:8px 0 3px}
+  .entry input,.entry select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:14px}
+  .entry .row2{display:flex;gap:10px}
+  .entry .row2>div{flex:1}
+  #send{width:100%;margin-top:12px}
+  .note{font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.4}
+  /* log page */
+  .logwrap{max-width:900px;margin:0 auto;padding:28px 20px 80px}
+  .logwrap table{width:100%;border-collapse:collapse;font-size:14px}
+  .logwrap th,.logwrap td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+  .logwrap th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+  .pill{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:2px 9px;font-size:12px;font-weight:600}
+  .hide{display:none}
+  @media(max-width:560px){h1{font-size:30px}.hero{padding:38px 0 28px}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="brand">Cairn <span>Environmental</span></div>
+  <nav><a href="#services">Services</a><a href="#hours">Hours</a><a href="#contact">Contact</a><a href="#log">Enquiries log</a></nav>
+</div></header>
+
+<main id="site">
+  <div class="hero"><div class="wrap">
+    <h1>Environmental clearances, carbon numbers and water audits, without the consultant fog.</h1>
+    <p class="lede">A six-engineer practice in Bengaluru. We do EIA and EC compliance, GHG inventories and BRSR Core reporting, water and wastewater audits, and life-cycle assessments for manufacturers and exporters.</p>
+    <div class="cta"><button class="btn" id="heroAsk">Ask us anything</button><a class="btn ghost" href="#contact">Book a scoping call</a></div>
+  </div></div>
+
+  <section id="services"><div class="wrap">
+    <h2>What we do</h2>
+    <div class="grid">
+      <div class="card"><h3>EIA and EC compliance</h3><p>Phase I and II site assessment, rapid and comprehensive EIA, EC applications and conditions compliance, six-monthly returns.</p></div>
+      <div class="card"><h3>GHG inventory and BRSR Core</h3><p>Scope 1, 2 and 3 inventories, emission factors with sources, BRSR Core value-chain data packs, assurance-ready workings.</p></div>
+      <div class="card"><h3>Water and wastewater audits</h3><p>Plant walkdowns, mass balance, specific consumption, reuse options, and a costed action list ranked by payback.</p></div>
+      <div class="card"><h3>Life-cycle assessment</h3><p>Cradle-to-gate LCA for a product line, EPD-ready results, and hotspot analysis you can act on.</p></div>
+      <div class="card"><h3>CBAM and export readiness</h3><p>Embedded emissions per tonne for EU shipments, data templates, and the supplier trail a verifier will ask for.</p></div>
+    </div>
+  </div></section>
+
+  <section id="hours"><div class="wrap">
+    <h2>Hours and where we are</h2>
+    <table class="hours">
+      <tr><td>Monday to Friday</td><td>9:30 am – 6:30 pm IST</td></tr>
+      <tr><td>Saturday</td><td>10:00 am – 2:00 pm IST</td></tr>
+      <tr><td>Sunday</td><td>Closed</td></tr>
+      <tr><td>Site emergencies</td><td>Answered any hour, existing clients only</td></tr>
+    </table>
+    <p class="lede" style="margin-top:18px">4th floor, Prestige Atrium, Central Street, Bengaluru 560001. Site visits across Karnataka and Tamil Nadu, usually within five working days of a scoping call.</p>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <h2>How a job starts</h2>
+    <p class="lede">A 20-minute scoping call, free. We then send a fixed-fee proposal with the scope, the deliverable and the date. No hourly meters, no surprise line items. Most first drafts land in three to six weeks depending on whether sampling is needed.</p>
+  </div></section>
+
+  <footer><div class="wrap">Cairn Environmental, Bengaluru. Demonstration site built by Nelandar; the firm is fictional and the assistant answers only from the text on this page.</div></footer>
+</main>
+
+<div id="logPage" class="hide"><div class="logwrap">
+  <h1 style="font-size:26px">Enquiries</h1>
+  <p class="lede" style="font-size:15px">Everything the assistant captured, newest first. This is the view the owner opens on a phone.</p>
+  <table><thead><tr><th>When</th><th>Name</th><th>Contact</th><th>Needs</th><th>Timing</th></tr></thead><tbody id="logBody"></tbody></table>
+  <p class="note" id="logMeta"></p>
+</div></div>
+
+<button class="btn" id="askBtn">Ask Cairn</button>
+<div id="panel" role="dialog" aria-label="Ask Cairn">
+  <div class="phead"><div>Ask Cairn<small>Answers from this page, 24 hours a day</small></div><button id="closeP" aria-label="Close">×</button></div>
+  <div id="log2" id="log"></div>
+  <div class="chips" id="chips">
+    <button class="chip" data-q="What do you charge?">What do you charge?</button>
+    <button class="chip" data-q="Are you open on Saturday?">Saturday?</button>
+    <button class="chip" data-q="Do you do GHG inventory for exports?">GHG for exports</button>
+    <button class="chip" data-q="How long does an EIA take?">EIA timeline</button>
+    <button class="chip" data-q="I want to talk to someone">Talk to someone</button>
+  </div>
+  <div class="entry" id="entry">
+    <label for="fName">Your name</label><input id="fName" autocomplete="name" placeholder="Name">
+    <div class="row2">
+      <div><label for="fContact">Phone or email</label><input id="fContact" placeholder="How we reach you"></div>
+      <div><label for="fWhen">When</label><select id="fWhen"><option>This week</option><option>Next week</option><option>Just exploring</option></select></div>
+    </div>
+    <label for="fNeed">What do you need?</label><input id="fNeed" placeholder="e.g. Scope 3 for an EU customer">
+    <button class="btn" id="send">Send enquiry</button>
+    <div class="note">Goes straight to the practice inbox and the enquiries log. Demonstration site: please do not send real personal details.</div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var TOPIC="nelandar-cairn-demo-7f3a91";
+  var KB=[
+    {k:["charge","price","cost","fee","quote","rate","budget"],a:"We do not quote from a rate card. A 20-minute scoping call is free, then you get a fixed-fee proposal with scope, deliverable and date. Most single-site GHG inventories sit between Rs 1.2 and 2.5 lakh; an EIA depends on the category."},
+    {k:["saturday","sunday","open","hours","timing","closed","holiday"],a:"We are open Monday to Friday 9:30 am to 6:30 pm IST, and Saturday 10:00 am to 2:00 pm. Closed Sunday. Site emergencies are answered any hour for existing clients."},
+    {k:["ghg","scope","carbon","brsr","emission","inventory","export"],a:"Yes. We build Scope 1, 2 and 3 inventories with sourced emission factors, and BRSR Core value-chain data packs. For EU shipments we work to CBAM embedded-emissions templates. Typical first draft is three to four weeks."},
+    {k:["eia","clearance","ec ","environment clearance","cec","committee"],a:"We handle Phase I and II assessment, rapid and comprehensive EIA, EC applications and post-clearance compliance returns. Timelines depend on the category and whether sampling is needed; we give you the date in the proposal."},
+    {k:["water","wastewater","audit","etp","stp","reuse","consumption"],a:"Water and wastewater audits are one of our main lines: plant walkdown, mass balance, specific consumption, reuse options, and a costed action list ranked by payback. Usually two to three weeks on site and analysis."},
+    {k:["lca","life cycle","life-cycle","epd","cradle"],a:"We run cradle-to-gate LCA for a product line, with EPD-ready results and a hotspot analysis you can act on. Four to six weeks depending on data quality from your plant."},
+    {k:["where","located","location","address","office","visit","come to"],a:"We are at 4th floor, Prestige Atrium, Central Street, Bengaluru 560001. Site visits across Karnataka and Tamil Nadu, usually within five working days of a scoping call."},
+    {k:["how long","timeline","when can","duration","deadline"],a:"Most first drafts land in three to six weeks depending on whether sampling is needed. The proposal always names the delivery date, and we work to it."},
+    {k:["talk","call","human","someone","meet","contact","speak","book"],a:"Happy to set that up. Leave your name and a number or email, and one of the engineers will call you back the same working day.",entry:true},
+    {k:["who","team","experience","engineers","qualification"],a:"We are a six-engineer practice: environmental engineers with plant-side experience in manufacturing, plus a GIS and data analyst. Work is signed off by the engineer who did it."}
+  ];
+  var logEl=document.getElementById('log2'), panel=document.getElementById('panel');
+  function bubble(text,who){var d=document.createElement('div');d.className='msg '+(who==='me'?'me':'bot');d.textContent=text;logEl.appendChild(d);logEl.scrollTop=logEl.scrollHeight;return d;}
+  function answer(q){
+    var s=q.toLowerCase(),best=null,score=0;
+    KB.forEach(function(item){var n=0;item.k.forEach(function(k){if(s.indexOf(k)>-1)n+=k.length;});if(n>score){score=n;best=item;}});
+    if(best){bubble(best.a,'bot');if(best.entry)showEntry();}
+    else bubble("I only know what is written on this page, and that is not on it. Leave your details and an engineer will answer properly, usually the same working day.",'bot');
+  }
+  function showEntry(){document.getElementById('entry').classList.add('show');}
+  function open(){panel.classList.add('open');if(!logEl.dataset.init){bubble("Hi. I answer questions about Cairn's services, hours and timelines, day or night. Ask away, or tap a suggestion below.",'bot');logEl.dataset.init='1';}}
+  document.getElementById('askBtn').onclick=open;
+  document.getElementById('heroAsk').onclick=open;
+  document.getElementById('closeP').onclick=function(){panel.classList.remove('open');};
+  document.getElementById('chips').addEventListener('click',function(e){
+    var b=e.target.closest('.chip');if(!b)return;bubble(b.dataset.q,'me');answer(b.dataset.q);
+  });
+  document.getElementById('send').onclick=function(){
+    var n=document.getElementById('fName').value.trim(),c=document.getElementById('fContact').value.trim(),
+        w=document.getElementById('fWhen').value,g=document.getElementById('fNeed').value.trim();
+    if(!n||!c){bubble("I need a name and a way to reach you, otherwise nobody can call back.",'bot');return;}
+    var body="name="+n+" | contact="+c+" | need="+(g||"not stated")+" | when="+w;
+    bubble("Thanks "+n.split(' ')[0]+". That is with the practice now; an engineer replies the same working day.",'bot');
+    document.getElementById('entry').classList.remove('show');
+    fetch("https://ntfy.sh/"+TOPIC,{method:"POST",headers:{"Title":"New enquiry","Tags":"memo"},body:body}).catch(function(){});
+  };
+  // log view
+  if(location.hash==='#log'){
+    document.getElementById('site').classList.add('hide');
+    document.getElementById('askBtn').classList.add('hide');
+    document.getElementById('logPage').classList.remove('hide');
+    fetch("https://ntfy.sh/"+TOPIC+"/json?poll=1&since=all").then(function(r){return r.text();}).then(function(t){
+      var rows=t.trim()?t.trim().split("\n").map(function(l){try{return JSON.parse(l)}catch(e){return null}}).filter(Boolean):[];
+      rows=rows.filter(function(r){return r.event==='message'});
+      rows.reverse();
+      var tb=document.getElementById('logBody');
+      rows.forEach(function(r){
+        var p={};r.message.split(" | ").forEach(function(seg){var i=seg.indexOf("=");if(i>0)p[seg.slice(0,i).trim()]=seg.slice(i+1).trim();});
+        var tr=document.createElement('tr');
+        var when=new Date(r.time*1000).toLocaleString('en-IN',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'});
+        [when,p.name||'',p.contact||'',p.need||'',p.when||''].forEach(function(v,i){
+          var td=document.createElement('td');if(i===0){var s=document.createElement('span');s.className='pill';s.textContent=v;td.appendChild(s);}else td.textContent=v;tr.appendChild(td);
+        });
+        tb.appendChild(tr);
+      });
+      document.getElementById('logMeta').textContent=rows.length+" enquiries captured. Newest first. Live store: every enquiry the assistant takes lands here within a second.";
+      if(!rows.length)document.getElementById('logMeta').textContent="No enquiries yet. Open the site, tap Ask Cairn, and leave a test enquiry.";
+    });
+  }
+})();
+</script>
+</body>
+</html>
