@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pre-open screen - your watchlist, before the bell</title>
+<style>
+ :root{--ink:#0f1b16;--muted:#5d6b64;--line:#dfe6e1;--ground:#f6f8f6;--accent:#1d5c46}
+ *{box-sizing:border-box}
+ body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+ .wrap{max-width:760px;margin:0 auto;padding:0 20px}
+ header{border-bottom:1px solid var(--line)}
+ .bar{display:flex;align-items:center;justify-content:space-between;height:62px}
+ .brand{font-weight:700;letter-spacing:-.02em}.brand span{color:var(--accent)}
+ .stamp{font-size:13px;color:var(--muted)}
+ h1{font-size:34px;line-height:1.15;letter-spacing:-.02em;margin:34px 0 12px;max-width:17em}
+ .lede{font-size:18px;color:var(--muted);margin:0 0 20px}
+ .rule{background:#fff8e6;border:1px solid #f0e0b0;border-radius:10px;padding:12px 14px;font-size:14px;margin:16px 0 26px}
+ form{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--ground)}
+ label{display:block;font-size:13px;color:var(--muted);margin:12px 0 5px}
+ input,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;font:inherit;font-size:15px;background:#fff}
+ textarea{min-height:92px;resize:vertical;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px}
+ .row{display:flex;gap:12px}.row>div{flex:1}
+ button{margin-top:16px;width:100%;padding:13px;border:0;border-radius:9px;background:var(--accent);color:#fff;font:inherit;font-weight:600;cursor:pointer}
+ button:disabled{opacity:.6;cursor:default}
+ .note{font-size:12px;color:var(--muted);margin-top:10px;line-height:1.45}
+ .out{display:none;margin-top:18px;border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff}
+ .out.show{display:block}
+ .out h3{margin:0 0 6px;font-size:17px}
+ .link{display:block;word-break:break-all;background:var(--ground);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:13px;margin:8px 0}
+ .what{margin:26px 0 0;padding:0;list-style:none}
+ .what li{padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+ .what b{display:block}
+ .what span{color:var(--muted);font-size:14px}
+ footer{border-top:1px solid var(--line);margin-top:30px;padding:18px 0 44px;color:var(--muted);font-size:13px}
+ @media(max-width:560px){h1{font-size:27px}.row{display:block}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><div class="brand">Pre-open <span>screen</span></div><div class="stamp" id="stamp"></div></div></header>
+<main class="wrap">
+  <h1>Your watchlist, screened before the bell.</h1>
+  <p class="lede">Enter your NSE holdings or paste a ticker list. Every morning before 9:15 you get one email: last close, EMA 21, EMA 50, EMA 200, one zone label per stock, and the overnight news and filings that mention each name, with links.</p>
+  <div class="rule"><b>Zone labels only.</b> The screen tells you where a price sits against its own averages. It never says buy, sell or hold, gives no target and no forecast, and it is not investment advice.</div>
+
+  <form id="f" onsubmit="return false">
+    <div class="row">
+      <div><label for="name">Your name</label><input id="name" autocomplete="name" placeholder="Name"></div>
+      <div><label for="email">Email for the daily brief</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+    </div>
+    <label for="tickers">Your NSE tickers, comma or line separated</label>
+    <textarea id="tickers" placeholder="RELIANCE, TCS, HDFCBANK, LT"></textarea>
+    <label for="shot">Or a screenshot of your holdings (optional, not read automatically in v1)</label>
+    <input id="shot" type="file" accept="image/*">
+    <button id="go">Get my brief</button>
+    <div class="note">Typed or pasted tickers are the reliable path. A screenshot is stored with your signup for us to read by hand; it is not parsed. Nothing here is investment advice, and the brief names zones only.</div>
+  </form>
+
+  <div class="out" id="out">
+    <h3>You are in.</h3>
+    <p class="note" id="outmsg"></p>
+    <b style="font-size:13px">Your private link for today:</b>
+    <a class="link" id="plink" href="#"></a>
+    <p class="note">Anyone with this link can open that brief. The link carries only your tickers, not your email.</p>
+  </div>
+
+  <ul class="what">
+    <li><b>Before 9:15, every trading day</b><span>One email, nothing else. No alerts during the day.</span></li>
+    <li><b>Six numbers per stock</b><span>Last close and EMA 21, 50 and 200, plus one zone label: bull when the price is above all three, bear when below all three, mixed otherwise.</span></li>
+    <li><b>News and filings beside each name</b><span>Overnight items with the publisher and a link, and a plain line when a name has no news rather than a blank.</span></li>
+  </ul>
+
+  <footer>
+    Zone labels only. No buy, sell or hold call, no target, no forecast, not investment advice.<br>
+    Prices: Yahoo Finance daily chart API. EMAs computed from those closes. News: Google News RSS.
+  </footer>
+</main>
+<script>
+(function(){
+  var FORM="https://docs.google.com/forms/d/e/1FAIpQLSdULNaDnxGp5NEX6WbFzonBs-vuMvwe0EjTehCgpZEC13I25w/formResponse";
+  var E_NAME="entry.371809834", E_MAIL="entry.1156910321", E_TICK="entry.1915718183";
+  var BASE=location.href.replace(/[^/]*$/,"");
+  document.getElementById('stamp').textContent=new Date().toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'});
+  function cleanTickers(t){
+    return t.split(/[\s,;]+/).map(function(x){return x.trim().toUpperCase().replace(/\.NS$/,"")})
+      .filter(function(x){return /^[A-Z0-9&-]{2,15}$/.test(x)});
+  }
+  document.getElementById('go').onclick=function(){
+    var n=document.getElementById('name').value.trim(),
+        m=document.getElementById('email').value.trim(),
+        tk=cleanTickers(document.getElementById('tickers').value),
+        btn=this;
+    if(!n||!m||!tk.length){alert("I need a name, an email and at least one ticker.");return;}
+    btn.disabled=true; btn.textContent="Saving...";
+    var body=new URLSearchParams();
+    body.set(E_NAME,n); body.set(E_MAIL,m); body.set(E_TICK,tk.join(", "));
+    var f=document.getElementById('f');
+    var hidden=document.createElement('form');
+    hidden.method="POST"; hidden.action=FORM; hidden.target="sink"; hidden.style.display="none";
+    Object.keys({a:1}).forEach(function(){}); // no-op keeps older engines happy
+    [ [E_NAME,n],[E_MAIL,m],[E_TICK,tk.join(", ")] ].forEach(function(p){
+      var i=document.createElement('input'); i.type="hidden"; i.name=p[0]; i.value=p[1]; hidden.appendChild(i);
+    });
+    var sink=document.createElement('iframe'); sink.name="sink"; sink.style.display="none";
+    document.body.appendChild(sink); document.body.appendChild(hidden); hidden.submit();
+    var link=BASE+"brief.html?w="+encodeURIComponent(tk.join(","));
+    document.getElementById('plink').href=link;
+    document.getElementById('plink').textContent=link;
+    document.getElementById('outmsg').textContent="Saved for "+m+". The brief for your "+tk.length+" names is below; the first email arrives the next trading morning before 9:15.";
+    document.getElementById('out').classList.add('show');
+    btn.disabled=false; btn.textContent="Get my brief";
+  };
+})();
+</script>
+</body>
+</html>

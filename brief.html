@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Your pre-open brief</title>
+<style>
+ :root{--ink:#0f1b16;--muted:#5d6b64;--line:#dfe6e1;--ground:#f6f8f6;--accent:#1d5c46}
+ *{box-sizing:border-box}
+ body{margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+ .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+ header{border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff}
+ .bar{display:flex;align-items:center;justify-content:space-between;height:60px}
+ .brand{font-weight:700}.brand span{color:var(--accent)}
+ .stamp{font-size:12.5px;color:var(--muted)}
+ h1{font-size:26px;letter-spacing:-.02em;margin:24px 0 4px}
+ .lede{color:var(--muted);margin:0 0 14px;font-size:14.5px}
+ .rule{background:#fff8e6;border:1px solid #f0e0b0;border-radius:10px;padding:10px 12px;font-size:13px;margin:0 0 20px}
+ .row{border:1px solid var(--line);border-radius:12px;padding:13px 15px;margin:0 0 12px}
+ .head{display:flex;justify-content:space-between;align-items:center}
+ .sym{font-weight:700;font-size:16.5px}
+ .zone{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-radius:999px;padding:3px 9px}
+ .zone.bull{background:#e7f4ec;color:#1d5c46}
+ .zone.bear{background:#fdeaea;color:#a02c2c}
+ .zone.mixed{background:#eef0f2;color:#4a5560}
+ .nums{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:11px 0 4px}
+ .nums div{background:var(--ground);border-radius:8px;padding:7px 9px}
+ .nums b{display:block;font-size:14.5px}
+ .nums span{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+ .news{margin:8px 0 0;padding-left:17px;font-size:13.5px}
+ .news li{margin:5px 0}
+ .news a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+ .src{display:block;font-size:11px;color:var(--muted)}
+ .none{color:var(--muted);list-style:none;margin-left:-17px}
+ footer{border-top:1px solid var(--line);margin-top:22px;padding:16px 0 40px;color:var(--muted);font-size:12px}
+ @media(max-width:560px){.nums{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><div class="brand">Pre-open <span>screen</span></div><div class="stamp" id="stamp"></div></div></header>
+<main class="wrap">
+  <h1>Your brief</h1>
+  <p class="lede" id="sub">Loading today's numbers.</p>
+  <div class="rule"><b>Zone labels only.</b> No buy, sell or hold call, no target, no forecast, not investment advice.</div>
+  <div id="rows"></div>
+  <footer id="foot"></footer>
+</main>
+<script>
+(function(){
+  var p=new URLSearchParams(location.search);
+  var want=(p.get('w')||'').split(',').map(function(s){return s.trim().toUpperCase().replace(/\.NS$/,'')}).filter(Boolean);
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]})}
+  fetch('screen.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+    var meta=d.meta, rows=d.rows;
+    document.getElementById('stamp').textContent=meta.generated_ist;
+    var pick=want.length?rows.filter(function(r){return want.indexOf(r.symbol)>-1}):rows;
+    var missing=want.filter(function(w){return !rows.some(function(r){return r.symbol===w})});
+    document.getElementById('sub').textContent=(want.length?pick.length+" of your "+want.length+" names":"Whole watchlist")+". Data as of the close on "+meta.last_close_date+".";
+    var host=document.getElementById('rows');
+    pick.forEach(function(r){
+      var z=r.zone, cls=z.split(' ')[0];
+      var items=(r.news||[]).slice(0,4).map(function(n){return '<li><a href="'+esc(n.link)+'" target="_blank" rel="noopener">'+esc(n.title)+'</a><span class="src">'+esc(n.source)+'</span></li>'}).join('')||'<li class="none">No news or filings in the last 24 hours.</li>';
+      var el=document.createElement('div'); el.className='row';
+      el.innerHTML='<div class="head"><span class="sym">'+esc(r.symbol)+'</span><span class="zone '+cls+'">'+esc(z)+'</span></div>'+
+        '<div class="nums"><div><b>'+r.close.toLocaleString('en-IN',{minimumFractionDigits:2})+'</b><span>close</span></div>'+
+        '<div><b>'+r.ema21.toLocaleString('en-IN',{minimumFractionDigits:2})+'</b><span>EMA 21</span></div>'+
+        '<div><b>'+r.ema50.toLocaleString('en-IN',{minimumFractionDigits:2})+'</b><span>EMA 50</span></div>'+
+        '<div><b>'+r.ema200.toLocaleString('en-IN',{minimumFractionDigits:2})+'</b><span>EMA 200</span></div></div>'+
+        '<ul class="news">'+items+'</ul>';
+      host.appendChild(el);
+    });
+    if(missing.length){var m=document.createElement('p');m.className='lede';m.textContent="Not in today's screen: "+missing.join(', ')+". The watchlist on this run covers a fixed set of large caps; a wider universe is the next step.";host.appendChild(m);}
+    document.getElementById('foot').innerHTML='Prices: '+esc(meta.price_source)+'.<br>News and filings: '+esc(meta.news_source)+'.<br>EMA seeded with the simple average of the first N closes, then recursive with k = 2/(N+1).';
+  }).catch(function(){document.getElementById('sub').textContent="Today's screen is not published yet. It is generated before the open.";});
+})();
+</script>
+</body>
+</html>
