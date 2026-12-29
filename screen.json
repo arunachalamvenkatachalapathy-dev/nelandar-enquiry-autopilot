@@ -1,44 +1,122 @@
 {
  "meta": {
-  "generated_ist": "29 Dec 2026, 08:12 IST",
+  "generated_ist": "29 Dec 2026, 15:29 IST",
   "price_source": "Yahoo Finance daily chart API (query1.finance.yahoo.com), 2 years of daily closes; EMAs computed in screen.py",
   "news_source": "Google News RSS, last 24 hours, per stock, each item linked to its publisher",
-  "last_close_date": "2026-12-28"
+  "last_close_date": "2026-12-29"
  },
  "rows": [
   {
    "symbol": "RELIANCE",
-   "date": "2026-12-28",
-   "close": 1230.4,
-   "ema21": 1274.15,
-   "ema50": 1283.35,
-   "ema200": 1309.85,
+   "date": "2026-12-29",
+   "close": 1216.2,
+   "ema21": 1268.88,
+   "ema50": 1280.72,
+   "ema200": 1308.92,
    "zone": "bear zone",
-   "closes_used": 494,
+   "closes_used": 495,
    "news": [
     {
-     "title": "Reliance, Rolls-Royce plan 400-acre aircraft engine plant in Andhra Pradesh - NewsBytes",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVA1T0w0VEFvb3F2bVF5a0dPWjhPYzR0RXNJMjFHYkpCRzI0aEVBNFd4MlNDX0FFSFVZa0lnTmpONzBlR2tzNmJPRC10bnJZeVhFV2NPV210amFKeTlOOGpjcXZQRFR2Q3RoR2ZvNk1tb3l4aXY2UU1JMFItTDRyZW51b1VmNnBlWHBZMk03ckhyRU15TzNzdkpjWm1oM0U0bW0xUUt4d2NKSkhIbzdlLQ?oc=5",
-     "published": "Mon, 28 Dec 2026 07:08:11 GMT",
-     "source": "NewsBytes"
+     "title": "Reliance Industries Share Price - Live NSE: RELIANCE Stock Price & Chart - Upstox",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6bHBYSldaWTEwM0pneWlBUVNlVjM0Njl2NFVCNGR3NTlneGlzM3VRa3Zha1RQWXJDRkxjUjR6V0hPTGsyN2FKTmFtak50X0pjUjNtQmhvMmRCTHJnNXdhYzI4c0lKU3hlVnB4cWRNbw?oc=5",
+     "published": "Mon, 28 Dec 2026 10:14:38 GMT",
+     "source": "Upstox"
+    },
+    {
+     "title": "Reliance Industries Limited takes direct 50.94% Network18 stake - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd3lXbGR2R0RXZnl4dEdyNVJXN3N1Yy1IbDNHbGZ6ekFPU192OEIzWHh5emVER0xKZkxqT3ZsRy1hbjc0cWJDYVhXd3V1bVVvTTJGZXYxX094RV9iWjNmQk9xdU5Jb3JCRjFka1RkSFVtOHMtQ3o4S3UwUkl2Q3o4aTNSN2RnQTgyZGx0X2Q4NjE0TkJMSmhNc0JGSHJjM3ZwLVVWdE93?oc=5",
+     "published": "Tue, 29 Dec 2026 04:47:36 GMT",
+     "source": "Multibagg AI"
+    },
+    {
+     "title": "Waaree Energies, Premier to RIL: Nuvama sees 30% to 85% upside in 4 renewable stocks - The Financial Express",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWlhXQWRUWFpIc3Rva3MyY0xrUEtVbUcwa1l6U09PQ245TDQwVzBQNnVPN01FNzlsUVpmUk16bVhaNmZnSG1raVE3VXhNUmtSYmUtR0lXTnoyZnRPVjgtYmUzeHA3WWdDMGl3dFBGUXRibFJocFBQT3cxMWF6ZzUtUlJwdzlBYjV2Y01Xdl9pRXVraTZwR0RtYW44NDFkTnF5NWpoVVFJZDlaZm5nRENEQlRqQ05jN3pwelF3WUxyd0tPUU9BR3kxYdIBzwFBVV95cUxPcUpyU3NMVGtubkI3OTdORlVhQXl5cEhQam9yb2N0WU1kRHZZZ2t4SUxTbER6TDNldlVOQXl4TzhqRFpLX2VqLUNfVlo4REs3cmI0NnRvc1VqdDhOSnhTMGVLUG1jaHM4dEJMeVd1TTNfTmpmRWVZVEFQYmQ3c0pvZlVDVXBBR01DR1dScm5BN0MwcXFjVU55REk5WW8zWC1uYmxuNmNWZzh2V2VvSlVDa2htMzZCMzd3QmMzN3FKeGJ4SlY3Tlp2aXBtc3VNS2M?oc=5",
+     "published": "Tue, 29 Dec 2026 06:35:34 GMT",
+     "source": "The Financial Express"
+    },
+    {
+     "title": "Michael Burry says AI bubble is busted, questions Nvidia's reliance on Jensen Huang (NVDA) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWlU3UE93bjI4MWdhN3FaTkJ4UXg0MmpER2pMclF5NjFKM0xNcURDREtuSnNqZThzVXM0amZXbmtzR3lWQURrb0MwUjNVS0dLZjhuOW90X0k0T1hMeEIyS3M5ZGp5ZjJlaEdfZ0FYVTdVZDZ1Y05wVWtFMmlORGVkX0ZTOERfanF3WVRlNF95NTVLY0tnQ21BT2hnOG5OU3dwMHhaSm0tWmJoY2JfUVBUeF9uQXFjQVJaUlZn?oc=5",
+     "published": "Tue, 29 Dec 2026 08:27:42 GMT",
+     "source": "Seeking Alpha"
     }
    ]
   },
   {
    "symbol": "TCS",
-   "date": "2026-12-28",
-   "close": 2492.4,
-   "ema21": 2537.77,
-   "ema50": 2485.0,
-   "ema200": 2488.19,
-   "zone": "mixed",
-   "closes_used": 494,
+   "date": "2026-12-29",
+   "close": 2458.1,
+   "ema21": 2530.53,
+   "ema50": 2483.95,
+   "ema200": 2487.89,
+   "zone": "bear zone",
+   "closes_used": 495,
    "news": [
+    {
+     "title": "TCS Share Price - Upstox",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xa3lkaFFielNzaEh0c3oxTzdzMzV1MDk5TzFMYnoweVkwWG02cVBRTHZSUmM2Q1JpYVpsN2l2VmZwMFpwUzI5cm5WOUFHSGE1c2ZsRjRTWWl3MmlNOGdQUmdkSlZLUUxqRUctcGVsdDA?oc=5",
+     "published": "Mon, 28 Dec 2026 11:30:46 GMT",
+     "source": "Upstox"
+    },
     {
      "title": "TCS, Infosys, Wipro: Trump Turns Focus To Offshoring Of US Jobs, Kotak Warns Of Fresh Policy Risk - NDTV Profit",
      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNS3dTX2VPcHJ6NEk2eGtPQnFmVjFCRU92b0Q5U0JGdGt3ekZjXzdCSHM2OTgtajAydVpUZ01CZWxCQzJwSnNhZG14UjhULVZCVDdrNlRaYmVSNDJxWG5Nd0hBaEttODE0OWpHZGdiZ1RfRl9YNUVJd0JiVHkzNWZMRHVKYi1zb1RrUmo5Z3RwSVVMWDk3V3dVN0ZRZGdIVnRFM1oya01PeVV0bGkyQzFzQnU1N1ZfWUZiSFd2ZzFhWDNCS2dXMVpoYnJQNWZGckxwaGNVWl9KSEtiNkcwV1J4UGlEUlFFcTl2U3NPVVM1ejVSaDQ4Z05vZ1NDQkozWUhJREJNeFhtQkxlZDBXUHBWQzdJNkZ4NWpxU0tzaFFHc9IBpwJBVV95cUxNb2hkOTFhV0hneFJmbU9jdU9kc0F6M0FOeU83WXN1bFJyUE9EOUVrbFRNUjhFb0VxbEdrOVZZTXF6MERJVnVhSFdlTkM5ZHNaN3QyWVZ3UWJTLUZUQ01SZGoxaUNxOVFjcS1RakRJejZuSWhlY0ViUDJHVkFOUGVpMlU2VVhxRWNrYUxRQk1oNHVzdDNIWjF1WlA5ODhhRHk1R25zN0ozbW40djd1MWVsWkFDYkJ2NVQyc1NKdXdtYzJmTEdiVXNaa24zdkNlajRUWm92ZVNJUFFqRWt6YzNjOGtNeWtkSUVXM3ZYZG5WQ19pa2M4SmxvRGctbFJlZDA5czFqdDVNQ25yd253RUh4aERYUlk2M0pVa1RBYV9fRzg4dzhnNlhr?oc=5",
      "published": "Tue, 29 Dec 2026 01:32:14 GMT",
      "source": "NDTV Profit"
+    },
+    {
+     "title": "Sensex Today Trades Lower; HDFC Bank & TCS Top Losers - TalkMarkets - Howl.Link",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE54bldGSnhhcnh6VnV4cUNUMjVLWDVMNmVvTGN4cmYwekpqbl96dnVCS041ekpDcDIzWXJj?oc=5",
+     "published": "Mon, 28 Dec 2026 10:00:00 GMT",
+     "source": "Howl.Link"
+    }
+   ]
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-29",
+   "close": 848.9,
+   "ema21": 856.11,
+   "ema50": 821.79,
+   "ema200": 801.76,
+   "zone": "mixed",
+   "closes_used": 495,
+   "news": [
+    {
+     "title": "Global Emerging Markets Fund's HDFC Bank Ltd(NSE:HDFCBANK) Holding History - GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFM3TjY5Ymc4bk1EUGo1RmpzZmlpSlhwd1ZBd1RKVE5aSFNYcFhJSFlIRGdvTGdfb1p1SFZ1a0hFdUZGUUZjQ0QzQ3llYUc3VGVLbXBKcG5QOWtRQ3l5bzNhUzY4VjZ0NHU5MkRtenZwdlFxUnFEQlBQYmxWTW43ZEhQcVlFaUFBZ1czMnBQNmp0QQ?oc=5",
+     "published": "Mon, 28 Dec 2026 17:08:59 GMT",
+     "source": "GuruFocus"
+    }
+   ]
+  },
+  {
+   "symbol": "LT",
+   "date": "2026-12-29",
+   "close": 4186.4,
+   "ema21": 4200.97,
+   "ema50": 4106.63,
+   "ema200": 3972.61,
+   "zone": "mixed",
+   "closes_used": 495,
+   "news": [
+    {
+     "title": "L&T Buildings & Factories Wins Large Orders Worth \u20b92,500\u20135,000 Cr for Real-Estate Projects Across Three States - scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQlRSd0Yxdm1HTUVzYTJWSTJVcDhZVWtKRVNPYlFFM21TZUNZeUd2WTVSNldFQ0ozeWRmMmJySDViUXFKNlU3RE1DQlJ6cUFDbzVGeTJ4WmNHcVNoY25lR3ZrMkVORUxaWG9MWnlCcTZzdFRheHpuUFVhNE51UzMwS3RXQXFCdGVUQWd1UldqN0FNTWFUZlQzRGQzb2pkLUtSU0lQQzdCdVFfVWVYT1d5ZENEeU4xNjRzclgtbEtjQ1Z5VmpxcF9vTlRncVdQa0loVGVzQkttSllQU2hSMTU5aHYxUkFPWHA3NnE5eEpUWlA4MUhiVGxwQllMMXE?oc=5",
+     "published": "Mon, 28 Dec 2026 23:16:18 GMT",
+     "source": "scanx.trade"
+    },
+    {
+     "title": "L&T Finance Ltd. Share Price Today - L&T Finance Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Cd1NEUlpoVkNUa0lobGVfcVhwclBwejN5eDB3cWYwN1lWdHpXY2Y2cHdIMXJVaFZrU3RnQ0NTVmJRc0gzT2UxZGRmQ3lCX2JHcGpSaDNYRVotQTA3OTJ6UEFHTXpLWktMSDZSWWwzZEVnaUJrZzRPdHJGLTJ6dw?oc=5",
+     "published": "Mon, 28 Dec 2026 10:22:00 GMT",
+     "source": "CNBC TV18"
+    },
+    {
+     "title": "L&T launches LTN Compute AI platform with Nvidia holding a 14% stake - MLQ.ai",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNHBYSVFQRG9ja3BhTXpuUHdmaXhNcWp1X3VqZEhEYU9UVjZPQ2ZUd0ZtazJtTWw1ZElPcHE3UnJzX1EwU3FwdWxaWi12QUMwZ2dOY1NTVDA3bEFKTFVTUERBODk0bmIzVkRVRjROTFRacmxDZEphTkVBU3lsYlVrRnF2OHhJUHFvOFFrb2xQLVc?oc=5",
+     "published": "Tue, 29 Dec 2026 05:20:46 GMT",
+     "source": "MLQ.ai"
     }
    ]
   }
