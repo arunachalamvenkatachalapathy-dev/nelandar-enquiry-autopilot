@@ -19,6 +19,19 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Check today's sent marker
+        id: guard
+        run: |
+          D=$(TZ=Asia/Kolkata date +%F)
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+          if [ -f "sent/$D" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "already sent on $D, the email step will be skipped"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "nothing sent yet on $D"
+          fi
+
       - name: Build the screen and the per-subscriber emails
         run: python3 run_daily.py
 
@@ -35,6 +48,8 @@ jobs:
           fi
 
       - name: Email every subscriber
+        id: mail
+        if: steps.guard.outputs.skip == 'false'
         env:
           # any one of these three makes the step send; see send_mail.py
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
@@ -42,4 +57,22 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           MAIL_FROM: ${{ vars.MAIL_FROM }}
-        run: python3 send_mail.py
+        run: |
+          set -o pipefail
+          python3 send_mail.py | tee /tmp/mail.log
+          if grep -q "^SKIP:" /tmp/mail.log; then
+            echo "sent=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "sent=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Mark today as sent
+        if: steps.guard.outputs.skip == 'false' && steps.mail.outputs.sent == 'true'
+        run: |
+          git config user.name "preopen-bot"
+          git config user.email "actions@users.noreply.github.com"
+          mkdir -p sent
+          date -u +"%Y-%m-%dT%H:%M:%SZ emails sent by the pre-open workflow" > "sent/${{ steps.guard.outputs.date }}"
+          git add sent
+          git commit -m "sent: ${{ steps.guard.outputs.date }}"
+          git push
