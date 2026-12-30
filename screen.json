@@ -1,50 +1,116 @@
 {
  "meta": {
-  "generated_ist": "30 Dec 2026, 08:16 IST",
+  "generated_ist": "30 Dec 2026, 15:21 IST",
   "price_source": "Yahoo Finance daily chart API (query1.finance.yahoo.com), 2 years of daily closes; EMAs computed in screen.py",
   "news_source": "Google News RSS, last 24 hours, per stock, each item linked to its publisher",
-  "last_close_date": "2026-12-29"
+  "last_close_date": "2026-12-30"
  },
  "rows": [
   {
    "symbol": "RELIANCE",
-   "date": "2026-12-29",
-   "close": 1221.0,
-   "ema21": 1269.32,
-   "ema50": 1280.91,
-   "ema200": 1308.97,
+   "date": "2026-12-30",
+   "close": 1225.2,
+   "ema21": 1265.31,
+   "ema50": 1278.72,
+   "ema200": 1308.13,
    "zone": "bear zone",
-   "closes_used": 495,
+   "closes_used": 496,
    "news": [
     {
-     "title": "Reliance Industries Limited takes direct 50.94% Network18 stake - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd3lXbGR2R0RXZnl4dEdyNVJXN3N1Yy1IbDNHbGZ6ekFPU192OEIzWHh5emVER0xKZkxqT3ZsRy1hbjc0cWJDYVhXd3V1bVVvTTJGZXYxX094RV9iWjNmQk9xdU5Jb3JCRjFka1RkSFVtOHMtQ3o4S3UwUkl2Q3o4aTNSN2RnQTgyZGx0X2Q4NjE0TkJMSmhNc0JGSHJjM3ZwLVVWdE93?oc=5",
-     "published": "Tue, 29 Dec 2026 04:47:36 GMT",
-     "source": "Multibagg AI"
+     "title": "Jio Financial Services shares: 10% dip in one month! Reliance Group stock jumps after this IRDAI approval; buy or wait? - Livemint",
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQemxuVmNfeWFtc2pVLWV0aUR4M2M5NmFYNjFIVFl0Z21pdFhGZVNSaG9jbXF2djdsYVBlTzlpS1ItU1FpTkNKQ1hYLS1ITS1TbURUUFhOM1k1am5ZNmNYSEtQNjlhMnl4NTBnY195VDR0UGpJUzdsSHBqQk1CZ3FXYjUtaVhWR19qcC02V3V5MktwdXJSVjE3b0N0QTZ2MkJUa2JsdGZNWXpyRjg1QVMycmtQalBiQlVsZW9GUUhaQlVMV3RmUmJTbVFpbjNsRno5ZnFhaFFObjF1bVlMT3ZzVFJleHpvejJoY0s5TkhXaDRTcVQ0Vl9KbENINnVBbU1MWkZFMEItcUxWOFhpYTV0b1FR0gGXAkFVX3lxTE9GZVpTTHRUUXNLUmoxLTlQOExLUUUweXl3V1pqczVhZTZiSkI2VFZVUjNXX1NQMFJiaFo0dE9YdTJXVDVMcGs0ZUU3ZnNLeUdYWGdicmJPV2FiOEtoS0tleTk5REpoNFJtZDlDOVVSTDJuZ3gyYUNJbXZRU1lUR0hJR1hmRFI4QnRpcGQ5YkRFZm9JRHFmZEMtU1YyNG42d1Ita2d6NWpra2tYMnl1WEREWEUzd3lnMmo1RUhLcndMTXdIZEJ4S0lyeE9NTm5xeFJFazlhMkZCLTZ0N1NGcmphZ1ZaSXZjVDMzSk5uVlBSdGNxNjBOSktHQkRjRVFZc2ROQ1luWGN5a2t3RFNzczMzdXo2cDdkdw?oc=5",
+     "published": "Wed, 30 Dec 2026 04:26:49 GMT",
+     "source": "Livemint"
+    },
+    {
+     "title": "Reliance acquires direct 50.94% stake in Network18 for INR 1,779 crore - PropNewsTime",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHBHYV9FRkNyS2pYelJ0dGh0WlNjempMQ0VvckR4YTdRRXdFX0VTS3ZJamlwVW9CeUM2aVNjQV9jQlJnVTB2alM5UWllNlZQbENoSmRXdnRFVTl3azJNYnoyQndCNFl5LTFiSDJXcDc2NDFpZGpJR19KcFRrUzZyOGdVcjRWQVgwX3VvbEVxYkZXWkY2ZU1xbVdpTkpiSFZ6dURxV0dDaEdPMmVTUmV4aVhlaWNOU2NtUmhrMGFoSQ?oc=5",
+     "published": "Wed, 30 Dec 2026 06:00:00 GMT",
+     "source": "PropNewsTime"
+    },
+    {
+     "title": "Buy, Sell Or Hold: Reliance Industries, Cupid, L&T, Hitachi Energy And Dixon Tech \u2014 Ask Profit - NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdENDSmJrV3dQLUZQN3NPODNxaktSZUxoMHZXaTFKakUxeUdlSW0zYW5hYzcxT1BrRWhGOFFkdUFhTFJUNW9TczB0eXViWjBsZS1vZGM0SDlQbnJFSGVkaWV1MGp6eXpoaFEzTVJxY2xQeTFlZUJNVk9hTG15MHNBX3B3TE4xbkJhdFcyUTU3bVZLMlR6UDN4emI4bnJjQjBSNjlTenprZXNoWlhwd3pkbnFIX3BkTXRhOHpNRExhUENneDMyNVhLT05HONIB0wFBVV95cUxONHlSUGFiY3JQYWV2NS1zeXRPX1g2akZ0b05fRVJPcXV5a2xyR1c1Z2lIQzRzekNaTzdadlBvMFVFbUMzQWNMUFFjRV9weURLa2JIMWIzanZRRFo5VU9vTEg0eE5sWVl2bm4wWUJ1b2M5V01rbFpfZHR2QUdZZy1GbldCdEVoczZ5MC1wWEFjUl9rUGQtc2FuQ2plZHMtV1lyNU5ZbVpLMW5JS0JrSTc4bkZwWldtdUV4OHlZQXRYbm9mZmY2c3JWSXNTTWJqRi04RC1r?oc=5",
+     "published": "Tue, 29 Dec 2026 14:20:25 GMT",
+     "source": "NDTV Profit"
+    },
+    {
+     "title": "Reliance Global Group, Inc. (NASDAQ: XGPU) Stock Price, News & Analysis - Kalkine",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QR3JKVkZSV0xVX05VankydmlCN0hMTU5qc3A5Qm9DRFFKQkVackpFdkJRWDlmSEROVVdJVDU5dGEyeUNkLWQtWlJWUEo3WFJ5Q3ktdGR3?oc=5",
+     "published": "Tue, 29 Dec 2026 12:41:06 GMT",
+     "source": "Kalkine"
     }
    ]
   },
   {
    "symbol": "TCS",
-   "date": "2026-12-29",
-   "close": 2470.7,
-   "ema21": 2531.67,
-   "ema50": 2484.44,
-   "ema200": 2488.01,
-   "zone": "bear zone",
-   "closes_used": 495,
+   "date": "2026-12-30",
+   "close": 2507.5,
+   "ema21": 2529.48,
+   "ema50": 2485.35,
+   "ema200": 2488.21,
+   "zone": "mixed",
+   "closes_used": 496,
    "news": [
+    {
+     "title": "Tata Motors PV and TCS among 6 Tata group stocks that fell over 20% in 2026. How many do you own? - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQU254UHhGV2Mzd19BWlBQamNNWHo2VmhQNmxuRVozbHMwd1hiSUFrdGpndWRST2tibWtrTWZNeG85cG5xR21ySVNhMzEyTXZiTGhPc3hyUzRMREZhOUNmZFM2dU12bTcwY2JCT0dobFhBM2pyT2ZMVWZ0RVhWaXpZYWxCM1ZyTmlDYXhCZXo1em9uYk00dXMxYmZ6a05IMktsUDlRX1h3Z3ZWTm1NbE5SLUJPclV3M1NXM25kRDJSMklDeDZIWjJXVGZZUldpYVdOUExjbkxLMWJwZW9mMUl3YlJEMFJVcEJVemRnTnc4YXNCNktHa2l6OFNn?oc=5",
+     "published": "Wed, 30 Dec 2026 09:18:53 GMT",
+     "source": "The Economic Times"
+    },
+    {
+     "title": "BSE, Eicher Motors To RIL, TCS: Nifty Stocks Record Highest Analyst Target Misses In Four Years - NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOV3huRnB2OVJ4ZE5FSGZ0SXJiV0JhMFp2MFhFUkFlbGY0X1Z0eXcwNUJwN1o4ZXNKZjdHX0habHZSN3JuU0gxQ2xkQ09MMEZ1ZGJNUmhkSU5sdEZ0Z3VZRzJlZnNIQ1pZQ0hkOWRXN0pVWHJ1RkFfQnJTc3BQbHQtZTB1M283WHZzamZvOEdJcVpNdVZjRnktQVJrbXZmWjhrRk5CU21FaDVTZ05DdGxyWVhXaXdrU0ZlSTdjaTVjMXZoZzBRNWNMQmFIUnpWNUlNOVNyT0g3VGNkdjlxemc0VW8xT3VERUnSAe8BQVVfeXFMTnYyOVRiZ25ib0djZWdGREtMWHV1c2VtSWpsVVlMUndHT3ZLTVVTSGx1RXY1dm1DaEZCbGc5OXNGRnAtaUJvaWM4UzRZbER5WmRuZXlFaE9aRmRLajlHNTFQQnFlOTRaRHo1bHQtbFJ0aHNUaWhadlRiNDFVWmNWaHZ0ZFJIT0FfZHJyTV9zM2NhVTRHT015QkZLYTVXYXZiSlk5Zlp5czA3WVJycTJUaV84LVNTSC11QURHS0dhTEMyeldOcFZtSE90ZEtJRWdWTGZpZW9BVkE4cDI5enBIdV8ySzlqaWZEV3hWQV9IdjQ?oc=5",
+     "published": "Wed, 30 Dec 2026 03:12:15 GMT",
+     "source": "NDTV Profit"
+    },
+    {
+     "title": "(TCS) Financial Trading Report (TCS:CA) - Stock Traders Daily",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNmlSWjZiRlRzYjhsTmc5TWNOZ0NlemxuVTFGTUpjWnBDMXpUSThKdWkxMUJuMi1tQkZGNmFYcWoxQy1rSTJTcWktMy1OMk52bWRJZERSUVdjR0pINGkySUMtLXYxV1JidGhNNU90UjZ6UllRRUtHTU5QMWtqYkJHOEt5QTVHV2lIR1A4Y1NNNA?oc=5",
+     "published": "Tue, 29 Dec 2026 22:40:51 GMT",
+     "source": "Stock Traders Daily"
+    },
     {
      "title": "Infosys, TCS, Wipro Below Buyback Price; HCLTech Above - FourWeekMBA",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNUF2YmhNY2p1QlJVbXFuUDMzeksyMU5MMC1GZlRUMVI0RTItcmcyZG04TmFNM3JLNjI1N2JvczlBdnFDNVVPVlRPWkUzMU1zcGsya0M4MWlPaU1mZWtiMDFxV2RLUDVrR2UzTUhxaU9RLS1aSGpTWkNteUtmQlpwaVZn?oc=5",
      "published": "Tue, 29 Dec 2026 15:02:42 GMT",
      "source": "FourWeekMBA"
-    },
+    }
+   ]
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-30",
+   "close": 833.25,
+   "ema21": 854.19,
+   "ema50": 822.31,
+   "ema200": 802.1,
+   "zone": "mixed",
+   "closes_used": 496,
+   "news": [
     {
-     "title": "TCS Paid \u20b94,150 a Share in Its 2023 Buyback; Now \u20b92,461 - FourWeekMBA",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMEl5UXBnNklGc05OOHY0b2VVdlVLSTlqSGxCT1NSVDJETnNrNGNJT3RJdEJUT3kzQkVHTEhIV0N5NEVQRUpWNzI1STc1ZHRIVDk5U1cxT3V6ejJNQWFQQWFONTlhWkk2WDZCaTNXdFBGWXdlNlBXR0lDeUs4SExlblVnQ2xxSWFHaHZZeHlwMjU2ZFE?oc=5",
-     "published": "Tue, 29 Dec 2026 12:52:50 GMT",
-     "source": "FourWeekMBA"
+     "title": "HDFC Bank shares dip around 2% - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSUFVWmhTcnNTSVNiN0FZVlN1S01zeERkTXYtVzZTRUtxYUdZeDZQdGswN1NPRzMzMXFTUGRUMVJQeVM4bmJkQXVxbjFqWFpIV01hanpCZlFPbFZQZDNhcjVtN1lSNVlPcHJhWWcxckRueF9SU2NkSnRLTHJFbW1JNTNCSzhqenkyS2I0MXVnRQ?oc=5",
+     "published": "Wed, 30 Dec 2026 08:40:50 GMT",
+     "source": "TradingView"
+    }
+   ]
+  },
+  {
+   "symbol": "LT",
+   "date": "2026-12-30",
+   "close": 4179.7,
+   "ema21": 4199.09,
+   "ema50": 4109.52,
+   "ema200": 3974.67,
+   "zone": "mixed",
+   "closes_used": 496,
+   "news": [
+    {
+     "title": "HDFC Bank, SBI, L&T to sell; Sun Pharma and Sona BLW to buy: Analysts' stock calls - CNBC TV18 - LinkedIn",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdWVIM180MV8tX3F3TG1OX3ZlajFvTHYwN09oa3BDRU1zX1lRZVFidGtDVUhqTXRjRzF3dmVUTmtoQXZScVBlNW5tSzZBNjd6aUEzYzUzWXhqR0pBWDNYT2JQNmNBTXVGYldtb2YyMU1Kdl9MMF9fUkp4Q1hNZDVCTzRtSlV3LWt5ZUR3ZC1ZZHdtSXlpZmIxbG54MEVWM3FxR0tpNVB1NlFyNHNFdFpPOVg0WXM?oc=5",
+     "published": "Tue, 29 Dec 2026 10:04:45 GMT",
+     "source": "LinkedIn"
     }
    ]
   }
