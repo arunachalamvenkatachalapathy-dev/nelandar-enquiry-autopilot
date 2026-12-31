@@ -1,56 +1,134 @@
 {
  "meta": {
-  "generated_ist": "31 Dec 2026, 08:13 IST",
+  "generated_ist": "31 Dec 2026, 15:20 IST",
   "price_source": "Yahoo Finance daily chart API (query1.finance.yahoo.com), 2 years of daily closes; EMAs computed in screen.py",
   "news_source": "Google News RSS, last 24 hours, per stock, each item linked to its publisher",
-  "last_close_date": "2026-12-30"
+  "last_close_date": "2026-12-31"
  },
  "rows": [
   {
    "symbol": "RELIANCE",
-   "date": "2026-12-30",
-   "close": 1220.7,
-   "ema21": 1264.9,
-   "ema50": 1278.54,
-   "ema200": 1308.09,
+   "date": "2026-12-31",
+   "close": 1225.9,
+   "ema21": 1261.36,
+   "ema50": 1276.48,
+   "ema200": 1307.29,
    "zone": "bear zone",
    "closes_used": 496,
    "news": [
     {
-     "title": "Reliance to consider buyback of shares on 20 January, stock soars - NDTV Profit",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUhFMWdTMEF5WVhGRUx5LTB5aDU0VWFpTEZWT0JMMHBzY1UzZ0o4Mi1GcG5CYlhPaVVkS1ROVjdRWFpsd2tWeWI5SUY0SWZkRjAxTlpkMkx1cnZxMGZtVXF5NEJ2Z3J6UW9fT1VZQnJiTmR6cHJoZkZ1RXN0Nm4zTUoxZkM3N1Rxd0toRGNYVThEM1h0S0hYLURJRVFCZl9DYjA3U3ZiSVRtZXRDUjN1TXNmS19Ta3c?oc=5",
-     "published": "Wed, 30 Dec 2026 08:53:25 GMT",
-     "source": "NDTV Profit"
+     "title": "Stock markets trim most of sharp early losses amid buying in SBI, Reliance Industries - DD News",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc3lEbGJVcHoyZ2FUYzBfSjVVMHV3WnBUWlVkN2Y4QXN1Mng0aDZ4Vzd1QzVzdzZUUFkybGdBOHNmVmlBUGJDRVg1TEszV19HSGNrZXQtaU45OGc3LXpleV9JMGN6eVNaUHRHSk5Lb0xKS3lDNVRSLU5PaHZMQm5IYmhibExvQWFlM19LODhFSDNnVmFHcTZLa2ZPR3pDYkRPWjBpNnBFVkl6d0xQWnpv?oc=5",
+     "published": "Wed, 30 Dec 2026 18:37:39 GMT",
+     "source": "DD News"
+    },
+    {
+     "title": "Reliance Industries Limited Takes Direct 50.94% Network18 Stake - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR0N0Y0liMlBIcXRwUmVGTEtkR1pxY2FnY3RvV0djNnp4UjVVZDM2dTltMmRFM0hPY0hFR1huWl9tTDktUjloanZNeW9wTV9BdENsOXo5cXp5VU1VX0FFdHZoTF9SQ0ducGEwTDg0Z1V3Uy01c0JnSzAxMXhaclBfamg0NGw4aUdRUEpnZ2stelduUWpPR3VSbWtYdk9CdlpOWkZkS1F6WFd6YzE1VGVGSVFsYkg?oc=5",
+     "published": "Thu, 31 Dec 2026 05:05:57 GMT",
+     "source": "Multibagg AI"
+    },
+    {
+     "title": "9,193 Call Contracts Traded on Reliance Industries Ltd as Stock Edges Higher Near Rs 1,250 Strike - MarketsMojo",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaEJ0WW94XzNSRUNkcm9TY1BxemFLS1lTWF94aTRtOWFaMTBRR1kzVUtJYWlNUjgzd0xDRS1NUzZYSHBzM3poVUdGMG81RHVxUV82ZXo1dUJZeHQ0QW1OLVFjcHlMN1NPbUxWLWpkTmVDQ3dmX3hpb2xoeUlyU2dXazZic0pNN3pNem11cEkyT0VyNzlTYmpwemlDZk5maWpmWVo5MGpSRHF4NGYyNVp2a3UybVRIS1Q3bG5CSWRSZmY2ZzhfQUlsYThwUmY4QQ?oc=5",
+     "published": "Thu, 31 Dec 2026 07:30:09 GMT",
+     "source": "MarketsMojo"
+    },
+    {
+     "title": "Reliance, Inc. (RS) Stock Forecasts - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcld5TFdBR3BySVBGcEpjdVJQRVZERzdvbi1DVTNWVXR4Y0pzbGtjWEdndHBLWEJaaWpvNHh6SnNKRkhOWVowYUZDbzlZXzhaZFI1UjZ2ejlZaThDUkRLT1duVG5xVTVmOW1LZ3pyWkZTT0tyYTlSdlEzTFo1bjIyS3UxQUY3MWlfTWEySFBGZw?oc=5",
+     "published": "Wed, 30 Dec 2026 20:59:29 GMT",
+     "source": "Yahoo Finance"
     }
    ]
   },
   {
    "symbol": "TCS",
-   "date": "2026-12-30",
-   "close": 2432.4,
-   "ema21": 2522.65,
-   "ema50": 2482.4,
-   "ema200": 2487.46,
-   "zone": "bear zone",
+   "date": "2026-12-31",
+   "close": 2512.6,
+   "ema21": 2521.74,
+   "ema50": 2483.59,
+   "ema200": 2487.66,
+   "zone": "mixed",
    "closes_used": 496,
    "news": [
     {
-     "title": "TCS Q3 FY2027 Earnings Call Scheduled for January 12, 2027 - Kalkine India",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdVZBNVNlRmNWd3p4ZXFxa0V2eU1rS3pON0piX3A5dk5URFh1S0ZlbktLMDlGbXpHSUh4eTlXSDMwcnNtLWNqaHdfbWFEY0IzMkVGcy1JdjlsMENCRzRRLTRKSVpfYUdqTXhnQUZ2bG5LeUZGSWZVUnpPemFPRXZXMEFnMnZrR0JhNVlnTUUwVTNWV0V4dDBjUl8yN01NZko4Vkd2X1BGSXBla1FRWllTWW92Y2VWNFJkZk43ZkRlVTYyRW0y?oc=5",
-     "published": "Wed, 30 Dec 2026 13:16:00 GMT",
+     "title": "TCS shares gain 3% ahead of Jan 12 results - BusinessLine",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckpuSHZOZFNsVEhvYnRKTEt3TmdZSklQdGFDMGJhOHZCcnl0UXNFT1ozMXRqRjNibHZOYmdJV3REdV9xMXBxYlVRRmNvQnN1d1ZkdDJ6OUZHaURIZ3FqVm9VVk1hQVFYQW1TZkZvVXFDbE81RE1Sdm1LSzFkcGw3ZGVoRW9ZVi03ak5MZi1LbG13RDY0elVNODA3dVl0dlBiS1RBSGcxQi13M0tTeEU5NUV0NXd6TlRrUDZNdDFNLUNCQdIByAFBVV95cUxQNmxSTGJtNVg5LVdXVkhidGtnakJFUW1RZjZ4SjdITW1DaEtUcDV3RmlWa2lXb041N2lVdzBVMXdIRlN2dUZKYUZCQUFMOTZwaWc3MU51MHlNYTY0TjBIQlhndDlOZDU5VEFBNWxhYURuc2tHNkdIZDE0R2ozc3VvdW5wNW9HNTFBRUxfcm01QTdmWDdzYnE0ajdxN3dOd2dpbDBrVnp4aEkwTi1JTVhUV2VacHgwa3ZZVG5xOEFidG5HZ3NTWm11NQ?oc=5",
+     "published": "Thu, 31 Dec 2026 08:25:21 GMT",
+     "source": "BusinessLine"
+    },
+    {
+     "title": "TCS shares gain 3% ahead of January 12 results - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXJfeURlTm9PY25sWW5WQVIwZElEQUJnSnIwLW5FODY0SmZPc1NTS1doeUxJVzF6UWdkMzQtM1BWNlRLcVZjV2ZMXzdfZ3FSdEtnMVdKTmNRNXJBcklQUnpXZHVKSFoySExDVkxkSDZjUkM4ejJXel9DM0dnVlpMUUtkdWpDOUY5WExId194NnVpVGVZOUN2SmJMbXJHS2Q5ZVdXTA?oc=5",
+     "published": "Thu, 31 Dec 2026 08:41:18 GMT",
+     "source": "TradingView"
+    },
+    {
+     "title": "TCS, Infosys, Wipro, HCLTech: Citi Stays Bearish On IT Stocks, Sees Muted Earnings Growth Through FY29 - NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOWHduc3NhcHdLTzEzdV94aHVfRU9RVHRGcmdkczlCUkM1YXAtWnFvSTdLaC1JZnpCQXFtVlpwa3ZETmVhQzVoQWs3NUNDVEoxOFpxdk85eDVlVGJLbUJfVEh4a2cyYmN3bDhzU3JnRmVRdEJJZW1aLTFqTWV0UzZPdVNXNVVyOHFwTy1CbWVaN1JScTV0WTI1TWFoS0YwX1hRcHBxTFp4YmJ0Y1U1N0VVQ2ZCVXVvaWt2RXY5NHdQN1JNRkx0dzZVUlhSZUZudUg5ekNrU0dqdUlVUmd1VlFzWHVnZHpmdDBxaC1qM2RJTWFpcm9CMF9sdFNCOVh1ZFUxellDcG4yeVdsUlJldGRHWm0tcjFOOElsdnFuTHFGWdIBpwJBVV95cUxPbE9sMVNXUm9xY3Jja0lSSTh6MXE1WHJGa1BEOWdaVXhfZUV3eTJpazZWeUVLUlBoQjd4c19lYlJNSHBxZk5GcDUtWV8yNmxUUU1lQ2xvR1F3SXJiQ3JOcGdRaXpCVmlRTVdOemFUQkxhSXJmODJMcWYwRnhOUUpZU3dtbWEwZW5rMVkwZ1NrN3E5MUsyZ0N6REtzYjlwc0kzN0RHYVBPOUZ1TlpGRXNrVi1yUUYzVlRnTWhhQU9xXzBjdFlYQktULWRNVld0WmdZcGV3LTdlQjc0MGZqUWFrS09BQlZaN2Q1aVU4aXE1MHNxR3dPVExaTzdTZ1Z6LUYyTl9iSTZQQ01hOGttMG8zek96NkI5OWtkZ0dxWGZOYlRQWDRINmxV?oc=5",
+     "published": "Thu, 31 Dec 2026 02:14:28 GMT",
+     "source": "NDTV Profit"
+    },
+    {
+     "title": "TCS Share (TCS): \u20b9112 Dividends in 2026; Board Meets Jan 12 - FourWeekMBA",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMmx1YmRGWVhocjZsc3VkWjcyRFk3d09SZHM3aTVPT01hXzBLTVdsNU93NUJVXzFjb3RVbVRPQ19nQUlTSGhZUW5kZk5HazZGN192b2NyYjB0WlkxbmhWT0JMOXJ5UEU5UXlqWlkwRnpLOHo0UkdhdnZKbmF2Q0ZpekhFYld5NnBmZkNEb041RFU2RW9jbm1mdmVBVmtrOGFEUHJhS2puMA?oc=5",
+     "published": "Thu, 31 Dec 2026 02:55:33 GMT",
+     "source": "FourWeekMBA"
+    }
+   ]
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-31",
+   "close": 845.9,
+   "ema21": 853.31,
+   "ema50": 823.18,
+   "ema200": 802.51,
+   "zone": "mixed",
+   "closes_used": 496,
+   "news": [
+    {
+     "title": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WdkJlRjNJZE9HNjlMcXd2U25qbnUtMFhSRXRscVA3UW9nRElrZ0oxTWdEaENMS1J1YWNsU2xUTG9uMV9GZkhaeU0zcmtoV1B1RjA1bExTNE1sNDA?oc=5",
+     "published": "Wed, 30 Dec 2026 13:59:59 GMT",
+     "source": "Yahoo Finance Singapore"
+    },
+    {
+     "title": "HDFC Bank Stock: Price Action, Debt and Momentum Readings - Kalkine India",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbnBGWjlqbW95YV80RVNiRWE0bjV4RlpmbVNWclJpNHYxMzFGVDJrMFg4c0dTY2htc1dVQ1hXckFNeVR0M2kyS3c4Nmt6bkM4YUVWRk9fekRtY096ZEpWTzRuQ1g3amNBckxKNktQdXExeng2NXU4ZFFaWEY5LUQ2bm9aOGZlekMzSGdkQ2RpdFZ1Q05vcHJWM3JmQzFDRE1PTXcxcU9FeGoxOE1Rd3FUbUZ2MWdMNkpNd3Q3QTZtMk5zYVFPeTBTV0ItUjdvUUFESXpHMmhLbFZ4RjlsdlpWWHFzbGFDVEpLTDczTmxR?oc=5",
+     "published": "Thu, 31 Dec 2026 05:20:00 GMT",
      "source": "Kalkine India"
     },
     {
-     "title": "Tata Consultancy Services Q2FY27 Results: Net profit at \u20b913,934 crore consolidated - scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR1Fsckpta05qT3JEQk1IUUZrd0NIN3R1YkFEN2xfMHJTaEcycU9DZ3lIWXJadTNZNjZ6WkVvQ3ZyTHVlRTdoX2Rnb0szMGlrQmYwakxUOTItcWJhRzVlSHNCaVhWWGVUX3JveXFqTmtuOVlERXkyR2QwQjNGVTR5UGR5Ukh0bi1OcWFxZ25vQ1Njc242dHZ1d1pDaDN4QXZTZWRuNFFxeWttSGh3RXZERnNKQjRhVUZXM3R1eWtB?oc=5",
-     "published": "Wed, 30 Dec 2026 13:44:36 GMT",
-     "source": "scanx.trade"
+     "title": "HDFC Bank shares gain on year\u2019s last day - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWkFpOUR1YWQ2T3lTUmFHTWpLWGE4bFJHMjd2X2JBczFESjVxQ2w1QUMyZTJTQnZURS13NlgxbnNwcERyaWVZZWM5SzgzLWRsNnBKRWFEdVZGMTlRUkx4RnNXSzFfX0Zxc3Z2T1J5RWE5cVJSSVNwMkVxQmNNeXZJRjZuSGdLeTBKMTlhcmRUc2k4ekxHSkRqYmpuWmJnZw?oc=5",
+     "published": "Thu, 31 Dec 2026 08:10:50 GMT",
+     "source": "TradingView"
     },
     {
-     "title": "Why Global Giants Are Selling Their India Tech Centres To TCS, Wipro And HCLTech - NDTV Profit",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYXpyTkpiSUpuR0tRYmltQ3FjbFk1ZkM4UXptNmZVRElLMlo2OHpVdFltYVFPR1NtazZjenZQODctak4xd2hqOGM5OU5CdEpFc1lzT3Zwc0hUejlmRkZwOHE1Q1VleTNVcHRlVlR5V0VDLWctMi1Da0xoQ29ONUhTdVh0Ukx2RjBXcWpXS0RyT21QVW4tV1BEU1BPZWtTZG9VcGhJZFlzQWd4YVVPZkk1T0hLay1RcXNqVDFha0JBRHfSAcgBQVVfeXFMUHdUQXF1NXcteWJ0VDcxd1pJZm9OZGNOaFcyaWx4X25nb0dtMU9mQnJ3UVFSczdBWmpFbUxTUFFBMllYQlBwRWQ5eGY4S2tZMW04djQ5OENNcmhSNHozNzNQMmVOMER4RDYxZHl5T2JsVXBrN1pkN0xTM0VJVkJvMEM0NzY5YW5pbmh4bC1vTzVvYUg0UUhuM09qczFLSnFtMW9nS0VKd2RpMmRPWS1BdFdVdk1maVpRbmJDTTNKZFFXaDZSN1V3dEg?oc=5",
-     "published": "Wed, 30 Dec 2026 14:11:11 GMT",
-     "source": "NDTV Profit"
+     "title": "Zee Business. . Stock Insights \n\nRIL \u092e\u0947\u0902 \u0930\u093f\u0915\u0935\u0930\u0940, \u0915\u094d\u092f\u093e \u0932\u094c\u091f\u0947\u0917\u0940 \u0924\u0947\u091c\u0940?\n\nHDFC Bank \u092e\u0947\u0902 \u20b9810 \u0915\u093e \u0938\u092a\u094b\u0930\u094d\u091f \u0915\u093f\u0924\u0928\u093e \u092e\u091c\u092c\u0942\u0924?\n\nBiocon \u092e\u0947\u0902 \u20b9450 \u092a\u0930 Make or Break?\n\n#StockInsights #RIL #HDFCBank #Biocon - Facebook",
+     "link": "https://news.google.com/rss/articles/CBMiggVBVV95cUxOa2pJbzMtejctaXFOcjktOEtlSHlQVDlyZW1uX0lPQ2RjMlNWVkNKd2doMmozNmZxbTJpcGlzQ2VSMGNRMDdzeVBYWEtXQllwRncxYVZ2U29UX1g4dWtKRFhpM0xSRng2Ui0yWkt2T3IwNFhiX3g2NmJXNHd1MktxRXVEMkxQc2JldW8zZ1pOSmlubFJTdFdxUGRYYWlTNHAzSDdkS0hfYmRKYUFDZS01R0N1Yk9wNGdoSmgzOU53N1dHUzJlWXNFc05XN0p1RG9aYVREeUZRSTBMYUZmNXFTWk53a1owQmFwcEZCdDBLTnBLNjhCNDNoNlpSMDgzTmdiOGNJNzg0Rlk0ejN2cFlmLThlY2FJcmhTV1l3US1aT05OUmhqc3B3RkVvbkxBSVllNktvaTRjLUwzQU9MWld6TGQ5ZEJNMGp4Y2k5RHNqRDQzNmJMaXhjaGljbEQ3blNQZlBhQV9jMWdsb0JSNDFYUnJXVldLWkd2dUZjS0lEZURBeFRHcFVzY3ltX09KbmtGQmhhMmhndEhXS2c4clpkUDNFZHFCdVd6SVFRMjVhYl83Y3FYeHBDdjBzUWgxbUlPc2JUaWFCa3BRVG5pMU9PU0ZCc3ZzSDBrckhXc1Nxc0RwSlJkT3RBVlZmM3pKcTVUUGpGcFR0ZFhPakotVDFsb2lYNGVFNmJJWEJaT3hHc3Nxa2VUbURwQ3VleEtnXzV6U1dlOVJJaTJva3l0SXdDOThPQmFWVV91WV9zSWhHLU52Y3pWVnVBWm5IZHlfdERfSHhkLTZ5b3JOaVNYZnRmRlhkNjRTQzRRZUM5STVyTUlnd1Nabm1RTkZWZE1oaWduZ2c?oc=5",
+     "published": "Thu, 31 Dec 2026 03:18:17 GMT",
+     "source": "Facebook"
+    }
+   ]
+  },
+  {
+   "symbol": "LT",
+   "date": "2026-12-31",
+   "close": 4188.6,
+   "ema21": 4198.78,
+   "ema50": 4112.91,
+   "ema200": 3976.77,
+   "zone": "mixed",
+   "closes_used": 496,
+   "news": [
+    {
+     "title": "Larsen & Toubro Stock: Price Action, Debt and Momentum Readings - Kalkine India",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3o2ZVgyOTg2bmRfTXh6YndfTG54dVpXY0VWWG1Bb0NWQ0RTbE9SY1R1SFEzLVhzbUxfYjNWOEVBNTBvRk1BT0wxaWVSelZYSlN6SjhVMmIwckFabzR0Q0tmNEZ6XzEtcmZlSGF5QUxCX1pLOTJSYm9aWnVSekJtNWlKdU9OQ2ZfcS0tQ2JJOTJHT2hsMTN2SEducE9XQms3LWpCcHFWWVZocTJQQWhMdGZrTFJSenBtX00yTzFkR2xySUlNZ3hoNUFld2Z4TnRCcFdJNHdZMWZiVUZZU1huMGpIOU5GUQ?oc=5",
+     "published": "Thu, 31 Dec 2026 05:27:00 GMT",
+     "source": "Kalkine India"
     }
    ]
   }
