@@ -1,142 +1,32 @@
 {
  "meta": {
-  "generated_ist": "01 Jan 2027, 15:42 IST",
+  "generated_ist": "02 Jan 2027, 08:13 IST",
   "price_source": "Yahoo Finance daily chart API (query1.finance.yahoo.com), 2 years of daily closes; EMAs computed in screen.py",
   "news_source": "Google News RSS, last 24 hours, per stock, each item linked to its publisher",
-  "last_close_date": "2027-01-01"
+  "last_close_date": "2026-12-31"
  },
  "rows": [
   {
    "symbol": "RELIANCE",
-   "date": "2027-01-01",
-   "close": 1230.7,
-   "ema21": 1258.99,
-   "ema50": 1274.88,
-   "ema200": 1306.58,
+   "date": "2026-12-31",
+   "close": 1231.0,
+   "ema21": 1261.82,
+   "ema50": 1276.68,
+   "ema200": 1307.34,
    "zone": "bear zone",
-   "closes_used": 496,
-   "news": [
-    {
-     "title": "Reliance to consider buyback of shares on 20 January, stock soars - NDTV Profit",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUhFMWdTMEF5WVhGRUx5LTB5aDU0VWFpTEZWT0JMMHBzY1UzZ0o4Mi1GcG5CYlhPaVVkS1ROVjdRWFpsd2tWeWI5SUY0SWZkRjAxTlpkMkx1cnZxMGZtVXF5NEJ2Z3J6UW9fT1VZQnJiTmR6cHJoZkZ1RXN0Nm4zTUoxZkM3N1Rxd0toRGNYVThEM1h0S0hYLURJRVFCZl9DYjA3U3ZiSVRtZXRDUjN1TXNmS19Ta3c?oc=5",
-     "published": "Fri, 01 Jan 2027 08:26:52 GMT",
-     "source": "NDTV Profit"
-    },
-    {
-     "title": "HDFC Bank, Reliance, Infosys and Airtel: How 4 stocks ended Nifty's 10-year winning streak - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSE5zZGNJMTdFRmI1ek5sMTE1ZDdVUy1mRERUTmdnc0txOXBFZVdrMVFOeDdwV0J5OHBtY2NQcEZmWnF5SXQydmRYX01oTnBYeUh0MUxoTEhNVGZfUGptQmo0T1hBMEJxbE1yWFZkV2p3TG1FZHM0ajlyXzVqM1llQzJLU0J4bmh4alAwRjZzZDFldGtHc2hIWHlSUlhnRnA4VG9KcTRaV2RZdTluYXFLYkxkMHRlejU4R2NONUNOZnJOeEVhMjJvMDBMVkJRVXIzaHdLSEZBVFNIUDR4LThGUEIzM2tKRDNYaVhFcENrTURrQdIB9wFBVV95cUxOSHJ1ZzU2OGdPcnMyd1JQRG5DV0pPT0JxSEFmVG93RW15VjJKWGhRc0dybDVpYmhkMEMtYnAtMFgtamlLN25fMExYWVNyOW9QLXlQVm5KMzNUVjVVR2xpV2RtdElqRjVQdmVBSlllRVFHZ2xialljR0VSTFdsRmFmU1lhMk9LOE4wYk9raXp0LTdaR3BFaEo0ZVE3UzhOcXZWSFdYMDdLS2F2TUhYT0V4UnF2cFBDbVI3QnE1cGwzbWFyTUJpLWcxOWlnUXpsN3l3YkVFWUVjb0IwQU9UeGhnWllPNEdxNndQbmVTNGdtWl9nb0hOWGhB?oc=5",
-     "published": "Fri, 01 Jan 2027 07:56:44 GMT",
-     "source": "The Economic Times"
-    },
-    {
-     "title": "Reliance: One Very Large Order Doesn't Make A Growth Story - Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbWJBMzlKeHBGVTdvRWRJd3lOSGhYdWNzNG1GUklhblZGX1RSdV9ISHZxQmNYYm5iZ3FDNU0tTnhQQ3drWks3VUx2a1AxTG5xalVyczllNko5Z19XRXMyV3lQVzVLUjNZZmFndHpmSkJSMERsLWNMMXJQTTRfUkNUTjg5WlExMFZ6QVNrVTMxZkZGOC1zdWJjN2lUUW5Tdw?oc=5",
-     "published": "Thu, 31 Dec 2026 10:25:37 GMT",
-     "source": "Seeking Alpha"
-    },
-    {
-     "title": "Reliance Industries NSE:RELIANCE Trading Window Closure Q3 FY27 - Kalkine India",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVE45cmZUTGEtam9YUmRwY1FIMlRlbUNab1piX2tmY2czVXp6YkNxbzBNalJOTWM2Qkg3OUg3VWJManJfbjFTNGNiR19IQUZ2X3BsWWJXeklXTmlaZGtRbXBsbWFqTFpqQXM5d2d2VlNJbzVZOWhMVzREdl92UDhQU3NpV3JmX1JOT3R6MGN2UVUyamFLUHNMLUhpWC1PYURIaGpwNGhaVGFuNjlNdGx0N1BndzM0M3lLWFBHYlpsem50bnloV09SZFdxamxMMHAtRFE?oc=5",
-     "published": "Thu, 31 Dec 2026 11:15:00 GMT",
-     "source": "Kalkine India"
-    }
-   ]
+   "closes_used": 495,
+   "news": []
   },
   {
    "symbol": "TCS",
-   "date": "2027-01-01",
-   "close": 2506.0,
-   "ema21": 2520.83,
-   "ema50": 2484.7,
-   "ema200": 2487.85,
+   "date": "2026-12-31",
+   "close": 2518.9,
+   "ema21": 2522.31,
+   "ema50": 2483.83,
+   "ema200": 2487.66,
    "zone": "mixed",
-   "closes_used": 496,
-   "news": [
-    {
-     "title": "TCS Share Price - Upstox",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xa3lkaFFielNzaEh0c3oxTzdzMzV1MDk5TzFMYnoweVkwWG02cVBRTHZSUmM2Q1JpYVpsN2l2VmZwMFpwUzI5cm5WOUFHSGE1c2ZsRjRTWWl3MmlNOGdQUmdkSlZLUUxqRUctcGVsdDA?oc=5",
-     "published": "Thu, 31 Dec 2026 19:25:48 GMT",
-     "source": "Upstox"
-    },
-    {
-     "title": "Upcoming dividend, bonus, split in January 2027: TCS, Sheetal Cool Products, Shukra Medtech, more - Check record dates - Livemint",
-     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOemJRWHMtZDZldWF1a3RfUndESUd2ODAwbzVTbG1PVWYzTF9CcUdJU1JRRXJ2Q2hTVGU3bG5yaHVpdDR6cXFBRGEwZGZWcE5jenVMYnRYNXZGN0V4Tkx5MVhuNXRIMWYzYUlaYTlXVm9vRkFrQWNtZ3otZnZBWEdqaUFqQzJ3MUFBVTdRSFppS3UyenBXUnRFd2ZBdUZxQUhQazlHMG5jS2lBV3BRZGFDRm01M2xwd3B3Y3NjcW84MzNRWjhVZEtMRTFvd1dld3l6NDFiNF9qQ0UxRDVTYVpXTlVtVXhRMVVJa3NXMVZ2X1BIdWZoLUw4aHQ2NEhjZVIyandVVGhxUjZxVXdQNDlz0gGUAkFVX3lxTE9BVmlUa1k4VG5IUVYySURMNlV3S3RNdlV3d2cxLVhNTUdZLXh4V3VJRXBtd3ZVa1lEaktjUVQ2M2dOVzRrYzMtdXdDTHNBcGU3bjkwSUlwa2ROb203Y3djNG15MkoxSXlLQUo0UERFQkR5OENZMDZvbG9xdDc5Y2EyQUdZYzl3UVJzTkRMZS1rcnVna19RTlljbFlaZHRtaVk0dVdocTYyOVlYWFpCaEZ1MXZNUUwxUEM2dkc5S0tubHJiQmx3QnBqd2Q3SEFyREdKaFA2MGpaUmlLNU9HRnZsdmt1bGpuQUNIa1dZOURXUG5pZkJNSnVfWjNLc2JZZWRrUlh3WWhzdXRjLXBjT3Rkb2NWYQ?oc=5",
-     "published": "Fri, 01 Jan 2027 07:43:28 GMT",
-     "source": "Livemint"
-    },
-    {
-     "title": "TCS shares rise 3% ahead of January 12 results announcement - FlipItMoney",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ2hydGpaLVJOQ3RTLUMzbllJYW1qa0huZzZ4X25TeVc5X0NKdGFqNUxIc21sUXMzSVdFdWI3SEZJcXBKbFZBUmRmRDYtMTh2R2lqQl92TGJHNlZkd1dxdzc2cW1EWjF2S1pVeDVYckF2UllXbFRMNTlVSDZic1h0RmE4dVhHTDV1MmJyY2p3?oc=5",
-     "published": "Thu, 31 Dec 2026 14:44:10 GMT",
-     "source": "FlipItMoney"
-    },
-    {
-     "title": "Key facts: TCS to report FY27 results Jan. 12; Citi raises target to \u20b92,085, keeps Sell - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSS05cm85T0FaMEhoN2hQdWxoaldZYkNXNnExWGZrekhYWDRLajE3cEZsZjlHLTc4RmFvRmFvQWFtTzl2OWE0YjlUYkkwYTRVOWhYazRubkNGbzhidmR5SEtDc1hvb1FEa01hZ3hyNlBtY3U2WW91ZDJSWmR6UWlodGRkVjMwSjVXQ0ZQQ1FfWlo5SzE3TWFTZS1kOG5OLUFvcDJBbUgwMFZHaFRhcWRzdkZxLXlCU0R0ay1KZzE2MXV1bXZqcWc3TW9XU0dQbFNnWUVZNTE3d3lNSzBD?oc=5",
-     "published": "Fri, 01 Jan 2027 02:00:00 GMT",
-     "source": "TradingView"
-    }
-   ]
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2027-01-01",
-   "close": 842.5,
-   "ema21": 852.5,
-   "ema50": 824.01,
-   "ema200": 802.92,
-   "zone": "mixed",
-   "closes_used": 496,
-   "news": [
-    {
-     "title": "HDFC Bank Share (HDFCBANK): 3 Big Stakes Equal \u20b9100 a Share - FourWeekMBA",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2RFeU0wVVQwd3VVNnh1ZHN6eE85QnViQUFKakJ1NmJNU1RtQ0Fnd1J2djk5OVpBdWpoSG1aRC1Ic1Z1NlZZdkk0V3JRSTg5NjJYc1JpdzZ1bkpZYnA3cDVpNGx3TUhiNjlreUMzREp4UDZDazhDc2dFT3gyeGZyeA?oc=5",
-     "published": "Fri, 01 Jan 2027 03:14:11 GMT",
-     "source": "FourWeekMBA"
-    },
-    {
-     "title": "HDFC Bank shares log first annual loss since 2013; stock ends 2026 down over 14% - Business Today",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYXFWdWdFcU1HZGxyWVZueW9Mc1ZnMTZaSWNpbEl6VHBKc1F6ekREczlaNEdENDVGQTl3MllnWnJZbVhXTnZBZ2ppZ2VzRXF3eG1RbVlrVVp5eDM3Z0I2NEJPazVyV2RKdHdVU0JvcWVnR2NvQVh5XzIyNTR1UFZkbW1Scm9pS3pRdHAzWlJzUmhrbndaa1M0al93ckctMUdCYkxQSGZXaGJaQi1WN0UxazFySlpxRGFONXlNaVBuUTZDbWdxMW92dWRjNTQ4VDdkSDQ1STdVNkhGUU5qbUk40gHkAUFVX3lxTE5tUWcwaE90cnJTSUoxTmNPcDk1YktiZnZBS1Zqa1ZkQUNsMnRNU2xXYndTUVlLVkt2WDhuRzl5VkpnUkt3LTR3NWpqbnlES1p0dGVES29jT21MR19FZFk4V2pzd1JycVNkWU0xUk1BMUJYUF8yRURhZlkwM1Q4OFYtNjFRRGJOTFMzdmF0cFJ1RU1nQnFVRThVN05wUUV5b1NYNmpRNzA2QmxVeUM5d29WN1hnU1BrTEd0T2lnLVdyQ2ZfOWRWZVotbnZhdGNxbTlyX0tRaEh4Sy1tbWdNQm1lSmJKeA?oc=5",
-     "published": "Thu, 31 Dec 2026 12:00:33 GMT",
-     "source": "Business Today"
-    }
-   ]
-  },
-  {
-   "symbol": "LT",
-   "date": "2027-01-01",
-   "close": 4193.5,
-   "ema21": 4199.24,
-   "ema50": 4116.5,
-   "ema200": 3978.92,
-   "zone": "mixed",
-   "closes_used": 496,
-   "news": [
-    {
-     "title": "L&T Finance Ltd. Share Price Today - L&T Finance Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Cd1NEUlpoVkNUa0lobGVfcVhwclBwejN5eDB3cWYwN1lWdHpXY2Y2cHdIMXJVaFZrU3RnQ0NTVmJRc0gzT2UxZGRmQ3lCX2JHcGpSaDNYRVotQTA3OTJ6UEFHTXpLWktMSDZSWWwzZEVnaUJrZzRPdHJGLTJ6dw?oc=5",
-     "published": "Thu, 31 Dec 2026 10:20:00 GMT",
-     "source": "CNBC TV18"
-    },
-    {
-     "title": "L&T Technology Services LTTS Wins USD 68.62M Deal - Kalkine India",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM3BzOXl6US1fSXEwNElhQUJ5eDA4VkFrbzlsd09hVFNULUJQaUZUaWZFaVF3QVlaVnlvVFF0MHQ0dE81d0pPTWVaRE1GZmdlMXpLWmdrRWE0cm1ybjJGZHU1Z3ZYVFFjZXZKSExHVUJKVThpT0dpZVlFY0VmdWJKbDlvQ1VBN2pYdF95VWp3TDA5am9sb1I0V0VlWlFINlBFRDBDLTYwejNaSm00NVczUzJYaWxUNjRrMElJUzRqZUpuUQ?oc=5",
-     "published": "Fri, 01 Jan 2027 02:39:00 GMT",
-     "source": "Kalkine India"
-    },
-    {
-     "title": "LTTS Share Price Today - L&T Technology Services on NSE/BSE - scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4eTBTNEQ3T2prQ0YzTnFPb19yaGR3VmktVzRnQzlZOTVrOUJ6WkhObTJpbXpFOUZyMmxJejVWTlFUaVk2UWxaemtUR0haU2RfRzZNQmZ2WUg2Z3Rrc3RHbEZzS3Y?oc=5",
-     "published": "Thu, 31 Dec 2026 10:32:31 GMT",
-     "source": "scanx.trade"
-    },
-    {
-     "title": "L&T Technology Services secures USD 68.62 million deal to deploy engineering intelligence across industrial operations - Big News Network.com",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdVh6MjYwWnY3bjVxN0Y4TGFjQ1VCMThGMEc3b2xJQ1ZyeVJuMy1YSVFiWF9waXcwTC1wZy03em9mMWRvalFrMzAxZFJqcXljNW1fclU4dXJMeXV5S3VsWkp4RTh5cmhFcGVoRFVVUmtocDU3c1pwZTNkNXp0RXZPM1ZHQzdrZHBsLTJmWEJsVXFUSUlKSFdUMVBLNFBKX2pacDVoNUZZM25fY1BXbk5JX1VTOWZNcFFKRjFnaTlDQTFkQ3phYlh5eWJYVzIxNFhBS2VGdG05V0Z4VzBJYjlET2tjQkkwT1RoUVMzbjVaWUtBWUct?oc=5",
-     "published": "Fri, 01 Jan 2027 07:36:00 GMT",
-     "source": "Big News Network.com"
-    }
-   ]
+   "closes_used": 495,
+   "news": []
   }
  ]
 }
